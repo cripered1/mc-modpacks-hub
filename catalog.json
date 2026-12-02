@@ -21,7 +21,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/cripered1/mc-modpacks-hub/main/packs/oritech-26.1.2/manifest.json"
     }
   ],
-  "hubSha256": "2ac354ca360209669381228333b88f9d3bbd8096ed4dc7ae9dc62ad51c1e92d9",
+  "hubSha256": "6ea91c2d6b4fc82c892892c4d98cba35b0ad11123ecd6587b3994aeb15e37387",
   "hubChangelog": "Friends Modpack Hub v2.1.0: исправлена ошибка кнопки «Играть/Папка/Обновить» (конфликт системной переменной $PID в PowerShell), исправлен Self-Updater для русских путей (Рабочий стол), добавлен Hero-баннер сборки, 3 карточки-инфографика и встроенная памятка игрока.",
-  "updatedAt": "2026-12-02T22:45:20Z"
+  "updatedAt": "2026-12-02T22:49:40Z"
 }
