@@ -1,24 +1,27 @@
 {
-    "schemaVersion":  1,
-    "hubName":  "Friends Modpack Hub",
-    "hubLatestVersion":  "1.0.0",
-    "hubDownloadUrl":  "",
-    "packs":  [
-                  {
-                      "id":  "oritech-26.1.2",
-                      "versionId":  "Oritech-26.1.2-NeoForge",
-                      "name":  "Oritech 26.1.2 · Co-op",
-                      "mcVersion":  "26.1.2",
-                      "loader":  "NeoForge 26.1.2.130",
-                      "javaVersion":  25,
-                      "recommendedRamMB":  6144,
-                      "latestVersion":  "1.0.0",
-                      "mandatory":  true,
-                      "updatedAt":  "2026-12-03T00:49:32.5449987+04:00",
-                      "summary":  "Техно-сборка вокруг Oritech + Refined Storage + EMI + Xaero + шейдеры Complementary/Solas/BSL",
-                      "changelog":  "Первый официальный релиз сборки Oritech 26.1.2 · Co-op (84 мода, 4 шейдера Complementary/Solas/BSL, настроенные кооп-конфиги: безопасный реактор Oritech, общие бесплатные Waystones, защита Lootr и Carry On, FTB Ultimine с защитой кирки, Target Dummy цифры урона, расширенный Refined Storage и Functional Storage).",
-                      "releaseManifestUrl":  "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/manifest-v1.0.0.json",
-                      "manifestUrl":  "https://raw.githubusercontent.com/cripered1/mc-modpacks-hub/main/packs/oritech-26.1.2/manifest.json"
-                  }
-              ]
+  "schemaVersion": 1,
+  "hubName": "Friends Modpack Hub",
+  "hubLatestVersion": "2.0.0",
+  "hubDownloadUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v2.0.0/FriendsModpackHub.zip",
+  "packs": [
+    {
+      "id": "oritech-26.1.2",
+      "versionId": "Oritech-26.1.2-NeoForge",
+      "name": "Oritech 26.1.2 · Co-op",
+      "mcVersion": "26.1.2",
+      "loader": "NeoForge 26.1.2.130",
+      "javaVersion": 25,
+      "recommendedRamMB": 6144,
+      "latestVersion": "1.0.0",
+      "mandatory": true,
+      "updatedAt": "2026-12-03T00:49:32.5449987+04:00",
+      "summary": "Техно-сборка вокруг Oritech + Refined Storage + EMI + Xaero + шейдеры Complementary/Solas/BSL",
+      "changelog": "Первый официальный релиз сборки Oritech 26.1.2 · Co-op (84 мода, 4 шейдера Complementary/Solas/BSL, настроенные кооп-конфиги: безопасный реактор Oritech, общие бесплатные Waystones, защита Lootr и Carry On, FTB Ultimine с защитой кирки, Target Dummy цифры урона, расширенный Refined Storage и Functional Storage).",
+      "releaseManifestUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/manifest-v1.0.0.json",
+      "manifestUrl": "https://raw.githubusercontent.com/cripered1/mc-modpacks-hub/main/packs/oritech-26.1.2/manifest.json"
+    }
+  ],
+  "hubSha256": "5c190d6b22d84c0a3ce4278de4b6ec2aeca7c1c2b5d36d976f4148767919b805",
+  "hubChangelog": "Friends Modpack Hub v2.0.0: обновлённый дизайн (Nordic / Modrinth / Obsidian / Светлая тема), кастомная иконка ярлыка, автообновление Hub по SHA-256 и защита личных миров/настроек.",
+  "updatedAt": "2026-12-02T21:40:11Z"
 }
