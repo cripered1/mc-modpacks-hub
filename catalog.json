@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "hubName": "Friends Modpack Hub",
-  "hubLatestVersion": "2.1.0",
-  "hubDownloadUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v2.1.0/FriendsModpackHub.zip",
+  "hubLatestVersion": "3.1.0",
+  "hubDownloadUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v3.1.0/FriendsModpackHub.zip",
   "packs": [
     {
       "id": "oritech-26.1.2",
@@ -21,7 +21,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/cripered1/mc-modpacks-hub/main/packs/oritech-26.1.2/manifest.json"
     }
   ],
-  "hubSha256": "6ea91c2d6b4fc82c892892c4d98cba35b0ad11123ecd6587b3994aeb15e37387",
-  "hubChangelog": "Friends Modpack Hub v2.1.0: исправлена ошибка кнопки «Играть/Папка/Обновить» (конфликт системной переменной $PID в PowerShell), исправлен Self-Updater для русских путей (Рабочий стол), добавлен Hero-баннер сборки, 3 карточки-инфографика и встроенная памятка игрока.",
-  "updatedAt": "2026-12-02T22:49:40Z"
+  "hubSha256": "87054aa7b7e4bf9bec3c8d4ad5f351b1c18af3a0cbed0e068434c62a1e3df617",
+  "hubChangelog": "Friends Modpack Hub v3.1.0: обновлённый движок ModpackCore, усиленное самообновление с проверкой SHA-256, защитой от Zip Slip и автоматическим откатом при сбое, единая матрица умного ОЗУ под шейдеры, безопасная чистая переустановка (с сохранением миров saves/ и меток xaero/), предпросмотр состава любых версий из истории, обновлённые темы WCAG AA (Nordic / Modrinth / Obsidian) и усиленная защита локального API.",
+  "updatedAt": "2026-12-03T17:46:46Z"
 }
