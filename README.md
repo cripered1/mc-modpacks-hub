@@ -23,11 +23,17 @@
 
 | Сборка | ID | Minecraft | Загрузчик | Версия | ОЗУ | Обновлено | Манифест |
 |---|---|---|---|---|---|---|---|
-| **Oritech 26.1.2 · Co-op** | `oritech-26.1.2` | `26.1.2` | NeoForge 26.1.2.130 | `v1.0.0` | 6 ГБ | 2026-12-03 | [`manifest.json`](packs/oritech-26.1.2/manifest.json) |
+| **Oritech 26.1.2 · Co-op** | `oritech-26.1.2` | `26.1.2` | NeoForge 26.1.2.130 | `v1.0.1` | 6 ГБ | 2026-12-03 | [`manifest.json`](packs/oritech-26.1.2/manifest.json) |
 
 ### Oritech 26.1.2 · Co-op (`oritech-26.1.2`)
-- **Описание:** Техно-сборка вокруг Oritech + Refined Storage + EMI + Xaero + шейдеры Complementary/Solas/BSL
-- **Последнее изменение (`v1.0.0`):** Первый официальный релиз сборки Oritech 26.1.2 · Co-op (84 мода, 4 шейдера Complementary/Solas/BSL, настроенные кооп-конфиги: безопасный реактор Oritech, общие бесплатные Waystones, защита Lootr и Carry On, FTB Ultimine с защитой кирки, Target Dummy цифры урона, расширенный Refined Storage и Functional Storage).
+- **Описание:** Техно-сборка вокруг Oritech
+- **Последнее изменение (`v1.0.1`):** ### ✨ Основные изменения
+- Starcatcher (`v3.3.10.2-NEOFORGE-26.1.2`)
+
+### ⚙️ Конфиги, переводы и прочее
+- Обновлён ресурспак русских переводов (`Workshop_RU_Translations.zip`)
+- Обновлены конфиги (2): `iris.properties`, `профиль шейдера ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2.txt`
+- Обновлены категории, иконки и русские описания в витрине «Состав сборки»
 
 ---
 
@@ -48,4 +54,4 @@ GitHub Releases:
 └── <pack-id>-vX.Y.Z                   # Файлы сборок с кросс-сборочной дедупликацией SHA-256
 ```
 
-<sub>Сгенерировано автоматически: MC-Пульт v3.1.0 · Обновлено: 2026-12-03T17:54:24Z</sub>
+<sub>Сгенерировано автоматически: MC-Пульт v3.2.0 · Обновлено: 2026-12-03T23:46:26Z</sub>
