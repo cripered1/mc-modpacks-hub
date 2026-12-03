@@ -21,7 +21,7 @@
       "manifestUrl": "https://raw.githubusercontent.com/cripered1/mc-modpacks-hub/main/packs/oritech-26.1.2/manifest.json"
     }
   ],
-  "hubSha256": "87054aa7b7e4bf9bec3c8d4ad5f351b1c18af3a0cbed0e068434c62a1e3df617",
-  "hubChangelog": "Friends Modpack Hub v3.1.0: обновлённый движок ModpackCore, усиленное самообновление с проверкой SHA-256, защитой от Zip Slip и автоматическим откатом при сбое, единая матрица умного ОЗУ под шейдеры, безопасная чистая переустановка (с сохранением миров saves/ и меток xaero/), предпросмотр состава любых версий из истории, обновлённые темы WCAG AA (Nordic / Modrinth / Obsidian) и усиленная защита локального API.",
-  "updatedAt": "2026-12-03T17:46:46Z"
+  "hubSha256": "60cfe49919c2fc8e753d68144fedf8c64a2524f561bedee49afb37bc017bac5f",
+  "hubChangelog": "Friends Modpack Hub v3.1.0: добавлен лаунчер Friends Modpack Hub.exe с фирменной иконкой (без мигания консоли), обновлённый движок ModpackCore, усиленное самообновление с проверкой SHA-256, защитой от Zip Slip и автоматическим откатом при сбое, единая матрица умного ОЗУ под шейдеры, безопасная чистая переустановка (с сохранением saves/ и xaero/), предпросмотр любых версий из истории и обновлённые темы WCAG AA.",
+  "updatedAt": "2026-12-03T17:54:24Z"
 }
