@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "packId": "oritech-26.1.2",
   "versionId": "Oritech-26.1.2-NeoForge",
-  "packVersion": "1.1.0",
+  "packVersion": "1.1.1",
   "name": "Oritech 26.1.2 · Co-op",
   "mcVersion": "26.1.2",
   "loaderType": "neoforge",
@@ -2299,7 +2299,7 @@
         "gallery": [],
         "iconUrl": "",
         "url": "",
-        "size": 108422
+        "size": 138090
       }
     ]
   },
@@ -2310,9 +2310,9 @@
   },
   "mandatory": true,
   "summary": "Техно-сборка вокруг Oritech",
-  "changelog": "### ➕ Добавлены моды\n- **AnimatedFrames** (`v1.8`) — Добавляет крафтовые блоки экранов и команды для вывода картинок, GIF-анимаций, видео и аудио…\n- **Chat Heads** (`v1.3.3`) — Отображает аккуратную иконку головы игрока рядом с каждым его сообщением в игровом чате. В д…\n- **Dream Displays** (`v1.10.11`) — Позволяет строить в мире настоящие экраны и смотреть видео, стримы и фильмы вместе с друзьям…\n- **Explorer's Compass** (`v26.1-3.3.0-neoforge`) — Добавляет крафтовый Компас исследователя, который позволяет выбрать нужную структуру в удобн…\n- **Explorify** (`v1.6.6`) — Добавляет коллекцию из более чем 14 атмосферных структур в ванильном стиле, делая путешестви…\n- **Geophilic** (`v3.7`) — Аккуратно преображает стандартные биомы Верхнего мира в духе ванильного Minecraft, не добавл…\n- **LuckPerms** (`v5.5.85`) — Гибкая система ролей и прав доступа для совместной игры на сервере. Позволяет аккуратно расп…\n- **Nature's Compass** (`v26.1-3.3.0-neoforge`) — Добавляет крафтовый Компас природы, позволяющий найти любой биом в мире и узнать подробную и…\n- **Particle Rain** (`v4.0.4`) — Заменяет плоские ванильные полоски дождя и снега на объёмные атмосферные частицы, реагирующи…\n- **Phonon** (`v0.4.0+mc26.1.2`) — Добавляет крафтовые колонки, переносной бумбокс, серверные плейлисты и радиостанции для совм…\n- **Ping Wheel** (`v1.12.1`) — Добавляет современную систему быстрых пингов как в кооперативных играх: одним нажатием кнопк…\n- **Subtle Effects** (`v1.15.3`) — Оживляет мир сотнями тонких визуальных деталей и микро-звуков: искры от костров и факелов, п…\n- **YUNG's Better Desert Temples** (`v26.1.2-NeoForge-5.1.1`) — Полностью перестраивает пустынные пирамиды в масштабные многоуровневые гробницы с загадками…\n- **YUNG's Better Dungeons** (`v26.1.2-NeoForge-6.1.1`) — Полностью перерабатывает подземные сокровищницы Minecraft, превращая скучные комнаты со спав…\n- **YUNG's Better Jungle Temples** (`v26.1.2-NeoForge-4.1.1`) — Превращает скромный храм в джунглях в захватывающий древний лабиринт с обновлённой архитекту…\n- **YUNG's Better Mineshafts** (`v26.1.2-NeoForge-6.1.1`) — Кардинально обновляет заброшенные шахты, превращая однообразные коридоры в разветвлённую сет…\n- **YUNG's Better Nether Fortresses** (`v26.1.2-NeoForge-4.1.1`) — Полностью перестраивает адские крепости в Незере, делая их масштабными цитаделями из трёх зо…\n- **YUNG's Better Ocean Monuments** (`v26.1.2-NeoForge-5.1.1`) — Полностью перестраивает подводные крепости, превращая их в величественные многозальные океан…\n- **YUNG's Better Strongholds** (`v26.1.2-NeoForge-6.1.1`) — Делает крепость Края масштабным и запоминающимся приключением перед финальной битвой с драко…\n- **YUNG's Better Witch Huts** (`v26.1.2-NeoForge-5.1.1`) — Обновляет болотные хижины ведьм, превращая однотипные ванильные домики в атмосферные пристан…\n- *Библиотеки (+4): Cristel Lib, Fzzy Config, kotlinforforge, YUNG's API*\n\n### ⚙️ Конфиги, баланс и механики\n- Обновлены конфиги (10): `fancytabsections-client.toml`, `libtooltips-client.toml`, `selling_bin-client.toml`, `selling_bin-server.toml`, `starcatcher-client.toml` и ещё 5\n\n### 🌐 Русские переводы и витрина\n- Перевод RU: RU-перевод через агента (61 namespaces, 8412 строк + 191 файлов ассетов)\n- Обновлены категории, иконки и RU-справки в витрине «Состав сборки»",
-  "updatedAt": "2026-12-04T16:03:33Z",
-  "releaseTag": "oritech-26.1.2-v1.1.0",
+  "changelog": "### ⚙️ Конфиги, баланс и механики\n- Обновлены конфиги (77): `betterdeserttemples-neoforge-26_1.toml`, `betterdeserttemples/neoforge-26_1/armorstands.json`, `betterdeserttemples/neoforge-26_1/itemframes.json`, `betterdeserttemples/neoforge-26_1/README.txt`, `betterdeserttemples/README.txt` и ещё 72\n\n### 🌐 Русские переводы и витрина\n- Обновлён RU-оверлей `Workshop_RU_Translations.zip` (RU-перевод через агента (9 namespaces, 949 строк))\n- Обновлены категории, иконки и RU-справки в витрине «Состав сборки»",
+  "updatedAt": "2026-12-04T16:30:24Z",
+  "releaseTag": "oritech-26.1.2-v1.1.1",
   "files": [
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/advancementplaques.toml",
@@ -2357,6 +2357,153 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/395e3d7a__betteradvancements-client.toml"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterdeserttemples-neoforge-26_1.toml",
+      "sha256": "c7355a13f2f7c4eeb3332ab67a2315e0662c7e5b434dc33d4624fccb9e815240",
+      "size": 578,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/c7355a13__betterdeserttemples-neoforge-26_1.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterdeserttemples/neoforge-26_1/armorstands.json",
+      "sha256": "227f8fe647bfb1069ff1505a4f5595b1505cc41d5b18f0aea0867cc295bc0ef7",
+      "size": 1344,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/227f8fe6__armorstands.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterdeserttemples/neoforge-26_1/itemframes.json",
+      "sha256": "3a221489eff343db89f09a7c477557dfa0b15e50590508d0c00fc66cc3d6e259",
+      "size": 824,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/3a221489__itemframes.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterdeserttemples/neoforge-26_1/README.txt",
+      "sha256": "80ba474fdd1912739a1dc3326de6539ccfceb9d5c97f540131b567e295a7b112",
+      "size": 1683,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/80ba474f__README.txt"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterdeserttemples/README.txt",
+      "sha256": "35fa2923885fd8b8a11331741469bad79d4c1cbd1f30b381f851f5dbbf78bcea",
+      "size": 726,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/35fa2923__README.txt"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterdungeons-neoforge-26_1.toml",
+      "sha256": "b03069c030f940550b4436d2f7c3dab582efa2fcc32b221ac30dbcb0617eab7f",
+      "size": 3486,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/b03069c0__betterdungeons-neoforge-26_1.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterfortresses-neoforge-26_1.toml",
+      "sha256": "0bef433c8253f63704694528c33dc854f2b28da084d420a61c43fd62d6e5301b",
+      "size": 425,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/0bef433c__betterfortresses-neoforge-26_1.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterfortresses/neoforge-26_1/itemframes.json",
+      "sha256": "dc916a9d972c13926da9d122fce4682888b6b465656711c1dce3811786d3c05f",
+      "size": 1161,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/dc916a9d__itemframes.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterfortresses/neoforge-26_1/README.txt",
+      "sha256": "1175dbf9cd2e7c91b1c852a51e3c0203c68484917e877465b283e2370ad62864",
+      "size": 1339,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/1175dbf9__README.txt"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterfortresses/README.txt",
+      "sha256": "440ab6fe569b0a1fa60dbd8d29447be7e46fe875fffc619043162270d42ec443",
+      "size": 867,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/440ab6fe__README.txt"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterjungletemples-neoforge-26_1.toml",
+      "sha256": "77ef014bd34c9f66bf40b3e6ae7a67bf7ec2a618b76eafff9f0921577d3ab1b9",
+      "size": 86,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/77ef014b__betterjungletemples-neoforge-26_1.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/bettermineshafts-neoforge-26_1.toml",
+      "sha256": "37ee9275b9680c2d07d395cf41769c456c9b93adbf85ddf6514ee601977fa099",
+      "size": 4151,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/37ee9275__bettermineshafts-neoforge-26_1.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betteroceanmonuments-neoforge-26_1.toml",
+      "sha256": "6c09d2a75810e76c719b355c3480d1dc14b135f944f4a85d2118a395efc916c5",
+      "size": 419,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/6c09d2a7__betteroceanmonuments-neoforge-26_1.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterstrongholds-neoforge-1_21.toml",
+      "sha256": "3f2ae4edfb2c45137f14dc6a1a4f02958735b9831c0762d19d9e57fe4ff72346",
+      "size": 621,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/3f2ae4ed__betterstrongholds-neoforge-1_21.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterstrongholds/neoforge-1_21/armorstands.json",
+      "sha256": "eaaa55c3d4f062c0a4c83d3bcb2413f44af934466b536b493833156cb0531cc4",
+      "size": 1391,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/eaaa55c3__armorstands.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterstrongholds/neoforge-1_21/itemframes.json",
+      "sha256": "88dd31277bd04fc7efdfe49ed05b5aa12c2f9701eae2330f244889d120e4bd53",
+      "size": 920,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/88dd3127__itemframes.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterstrongholds/neoforge-1_21/ores.json",
+      "sha256": "0d2c6be82e14e180d771f17e33d0df868fd34d65877dfaa214fb8e8f4597a961",
+      "size": 346,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/0d2c6be8__ores.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterstrongholds/neoforge-1_21/rareblocks.json",
+      "sha256": "9358e97aff3e57ef45202cb319a6491e8ab7d0cedfa32f7383b1ea3d4d9814a8",
+      "size": 238,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/9358e97a__rareblocks.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterstrongholds/neoforge-1_21/README.txt",
+      "sha256": "5aad271e60a03218eb5207dd78df8d1d36c676f212bf823701e33646010d2f19",
+      "size": 2830,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/5aad271e__README.txt"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterstrongholds/README.txt",
+      "sha256": "cd97289ac49b09b032d9c69a2f893b8fa9f73849b4adb9f63f8486a83bf2fd5a",
+      "size": 719,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/cd97289a__README.txt"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/betterwitchhuts-neoforge-26_1.toml",
+      "sha256": "0fa4f192f54dc1fc4f7ac7ab8be7cba88e324fe21571777cb8a6d404f6ce49a9",
+      "size": 404,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/0fa4f192__betterwitchhuts-neoforge-26_1.toml"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/config/cabletiers-common.toml",
       "sha256": "16e5ae610fe83fd4fee906904236a0348b440a5f85d1ae5f39e2f846d18095b7",
       "size": 3708,
@@ -2378,6 +2525,13 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/d266fb7c__carryon-common.toml"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/config/chat_heads.json5",
+      "sha256": "fa175af7dd30cb6c61460cb097f95fd70be41354d624cba2b75bee8255f661ef",
+      "size": 249,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/fa175af7__chat_heads.json5"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/config/chunky/config.json",
       "sha256": "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8",
       "size": 146,
@@ -2390,6 +2544,160 @@
       "size": 1092,
       "policy": "sync",
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/806dc200__corpse-server.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/auto_config_settings.json5",
+      "sha256": "de7b2c20171712fb50a7cce9481430d68a847bf669566ac8ac8957d32010e003",
+      "size": 895,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/de7b2c20__auto_config_settings.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/betterdeserttemples/structure_placement_config.json5",
+      "sha256": "bb1d6370895f06c1a25d8262197770b1a3e76fba12e41e3999eceb12a4abea5c",
+      "size": 83,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/bb1d6370__structure_placement_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/betterdeserttemples/structure_toggle_config.json5",
+      "sha256": "336881e94dca3c396214fe8d596f8232d83d93e1f7ceb7d93b5f726856c70464",
+      "size": 51,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/336881e9__structure_toggle_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/betterdungeons/structure_placement_config.json5",
+      "sha256": "fbcf60381da2763777f02f1c070032d16bca9ad6c275138e84803dab6c2af161",
+      "size": 422,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/fbcf6038__structure_placement_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/betterdungeons/structure_toggle_config.json5",
+      "sha256": "32e68a391cb1bfa42b49ed9b9541a110a6c7f99e864f34ebc23fd9925f4daf99",
+      "size": 271,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/32e68a39__structure_toggle_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/betterfortresses/structure_placement_config.json5",
+      "sha256": "77f1e06a2f2383bc9b0978c25c1cfec48d13e63a97d5d772cf1cf49fea8ef2d6",
+      "size": 78,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/77f1e06a__structure_placement_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/betterfortresses/structure_toggle_config.json5",
+      "sha256": "ed8e4285d0a43d5754f99e2065c55df29cc9533ed3e2af9715c573c6b6fa712c",
+      "size": 40,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/ed8e4285__structure_toggle_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/betterjungletemples/structure_placement_config.json5",
+      "sha256": "bd46a66e669ca6e291e7979c553a04f257b438f9c5323adfd58ba92ac911c8b4",
+      "size": 83,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/bd46a66e__structure_placement_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/betterjungletemples/structure_toggle_config.json5",
+      "sha256": "700ac5405c5be7f6ff592c76222587250c42976cf1a9c9f423946beadd1a5c91",
+      "size": 51,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/700ac540__structure_toggle_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/bettermineshafts/structure_placement_config.json5",
+      "sha256": "416ab098bea71e6af6868d0c69ec6dfad9280232e0fc6d70adb32a0ca1d2b3bb",
+      "size": 100,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/416ab098__structure_placement_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/bettermineshafts/structure_toggle_config.json5",
+      "sha256": "883d40041a9c1e397adb404d819ffac9e96a51439f8c9022f88c7cf395489c60",
+      "size": 394,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/883d4004__structure_toggle_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/betteroceanmonuments/structure_placement_config.json5",
+      "sha256": "b31f27d1040f6079bbda857208a73e9c65b61133c1cafc63ff73660680e32c13",
+      "size": 84,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/b31f27d1__structure_placement_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/betteroceanmonuments/structure_toggle_config.json5",
+      "sha256": "3e279c576e75a17f08bfe46d4707fbc38436ff785c982178a2d3ba53925faf4f",
+      "size": 52,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/3e279c57__structure_toggle_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/betterstrongholds/structure_placement_config.json5",
+      "sha256": "1d1fd9ae8d62a338284d6a1ea3ab117a043fc15a5200f146b9e8ce75fac89bcc",
+      "size": 80,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/1d1fd9ae__structure_placement_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/betterstrongholds/structure_toggle_config.json5",
+      "sha256": "5a073149c3dc8eca8df07bb425052d36aa16014b021a37e60dc2e9e90218515b",
+      "size": 44,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/5a073149__structure_toggle_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/betterwitchhuts/structure_placement_config.json5",
+      "sha256": "f9a792c8ae215ab2df61a02b8f33cae5874cd8ce89e93939aec675df21866a14",
+      "size": 156,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/f9a792c8__structure_placement_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/betterwitchhuts/structure_toggle_config.json5",
+      "sha256": "281eed3193e6f8abaf826aa4385d9fd203e7a03cbf3d7d0b54d894ae01784dc7",
+      "size": 88,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/281eed31__structure_toggle_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/built_in_packs.json5",
+      "sha256": "266761717cb03c996179f460937d88630ad8257dfb8326a6936ddce2eb5f28fb",
+      "size": 325,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/26676171__built_in_packs.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/explorify/structure_placement_config.json5",
+      "sha256": "b62bc9f5047bc1c1b8b62e7d71b2314ad4349af5cef35c63144bad6fb0591ad2",
+      "size": 1337,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/b62bc9f5__structure_placement_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/explorify/structure_toggle_config.json5",
+      "sha256": "1923a4597e7ee5291a74ba8a97510340ef72f2202108c3895bf074031275e135",
+      "size": 857,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/1923a459__structure_toggle_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/supplementaries/structure_placement_config.json5",
+      "sha256": "1ce6d4db0f4c319c66d4657c31346d19e74e5e22492cb7f41d51b27a8a4f6fdf",
+      "size": 156,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/1ce6d4db__structure_placement_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/cristellib/supplementaries/structure_toggle_config.json5",
+      "sha256": "c0d0209fed320e7ad7fbcb19fe9a18a5282da0f36bc27eb990514611e3bb77bc",
+      "size": 80,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/c0d0209f__structure_toggle_config.json5"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/curios-client.toml",
@@ -2411,6 +2719,104 @@
       "size": 483,
       "policy": "sync",
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/1a3bee95__curios-server.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/dreamdisplays/config.toml",
+      "sha256": "33aab22ba1af1f6dd8e0c669a7ac367e89f5dce3c0e78590acd4a461740d238a",
+      "size": 4856,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/33aab22b__config.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/dreamdisplays/config.yml",
+      "sha256": "5a6573880295451047c5a96f2ac6e924acc859f040549f3577597291f8905ea9",
+      "size": 411,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/5a657388__config.yml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/dreamdisplays/lang/be.json",
+      "sha256": "8954d7538bcab8049120bb56b3f94abbbed4944469b711ac2610ec622e313d81",
+      "size": 19932,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/8954d753__be.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/dreamdisplays/lang/cs.json",
+      "sha256": "7296b3b25b0d5b89ec8bcbd9768109cad9d27a27aa2716e130959bb7b8654561",
+      "size": 15135,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/7296b3b2__cs.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/dreamdisplays/lang/de.json",
+      "sha256": "4fd7c2e99c478a0dc51951f0ef42c9060d2ac3e8c215740d5bbb5d8d63f71ff2",
+      "size": 15467,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/4fd7c2e9__de.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/dreamdisplays/lang/en.json",
+      "sha256": "06d1a5692fbf3dffd0248a88b497e7cc99efaaa01f2cfb3ccc8d32b55080c732",
+      "size": 14402,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/06d1a569__en.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/dreamdisplays/lang/es.json",
+      "sha256": "c1e63239c126924131ca6f2a4d4496dac371f01d941c10c5628059c4bb929aad",
+      "size": 15621,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/c1e63239__es.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/dreamdisplays/lang/fr.json",
+      "sha256": "2f4b3bc801cf6a3869108fb575e47ef6d85c27f8d679131ce9528688b267e5d7",
+      "size": 15736,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/2f4b3bc8__fr.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/dreamdisplays/lang/he.json",
+      "sha256": "2dce563611a7ca527fd941c688959481c38080d0c8d819b13e3c175ec7db4736",
+      "size": 16873,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/2dce5636__he.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/dreamdisplays/lang/it.json",
+      "sha256": "f3142972a2c72b90fdc07e7f79cb6a03928197f674b2f2a578060edbf6af36b7",
+      "size": 15325,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/f3142972__it.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/dreamdisplays/lang/pl.json",
+      "sha256": "e804e75a3accbb16996edbc4a5f8a6031614dc4fec17e150a96e2810d6e2fd1b",
+      "size": 15209,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/e804e75a__pl.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/dreamdisplays/lang/ru.json",
+      "sha256": "e0e46538cee89f162363170faaab5a133d0870e58573e40cce1e8c6ddf185f2a",
+      "size": 19947,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/e0e46538__ru.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/dreamdisplays/lang/uk.json",
+      "sha256": "1e071bb59e8012d352ea4532fa0eba58a5f5d4db35707908a23a7ae3b5e381cb",
+      "size": 19800,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/1e071bb5__uk.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/dreamdisplays/lang/zh.json",
+      "sha256": "7ec73d271c59ba866c9c31ddfba56d4cbe9b9b562c1e2081da2dfa23fc7112b7",
+      "size": 14212,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/7ec73d27__zh.json"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/dummmmmmy-client.toml",
@@ -2446,6 +2852,20 @@
       "size": 4456,
       "policy": "create-only",
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/3d754b2d__settings.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/explorerscompass-client.toml",
+      "sha256": "7d005b7e0bbbff0724725b6d801d6d6155b6c76720d14a08ababf6244b9c5661",
+      "size": 515,
+      "policy": "create-only",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/7d005b7e__explorerscompass-client.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/explorerscompass-common.toml",
+      "sha256": "71cefa5f2a900b1f7e6548d26f845285f93c5144679267ca2f16f6c8e3514339",
+      "size": 2137,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/71cefa5f__explorerscompass-common.toml"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/fancytabsections-client.toml",
@@ -2504,6 +2924,13 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/29e9cec9__functionalstorage-common.toml"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/config/fzzy_config/keybinds.toml",
+      "sha256": "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f",
+      "size": 6403,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/26ac5810__keybinds.toml"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/config/highlighter.toml",
       "sha256": "8fe25a06991fb387c08663b895898691e0bdbadf4139f6d81748a20372ff32c8",
       "size": 716,
@@ -2526,10 +2953,10 @@
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/iris.properties",
-      "sha256": "6817339d382a18dd7c2e76c7f034c87e3e3d2829f654537ea87f1aeb662fd02d",
+      "sha256": "3bad098f2d26be6dfc48260d643b0ac57a66ebda52ac83b7ec5a4903fc53d72a",
       "size": 341,
       "policy": "create-only",
-      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/6817339d__iris.properties"
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/3bad098f__iris.properties"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/jade/hide-blocks.json",
@@ -2658,6 +3085,20 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/4069ce1a__MouseTweaks.cfg"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/config/naturescompass-client.toml",
+      "sha256": "a5d664ed8aeecd77bd09611cba93d5f8e3194da8140666d3e97a0c4973dd0981",
+      "size": 444,
+      "policy": "create-only",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/a5d664ed__naturescompass-client.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/naturescompass-common.toml",
+      "sha256": "7203565f8f167b2dd5550cd6fa22cdcc414076f97034e935a89d2b7fc9dc7efb",
+      "size": 2227,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/7203565f__naturescompass-common.toml"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/config/neoforge-client.toml",
       "sha256": "1f69c6a59370dc2ffeaeb140228778afed47f7c569009c48542e69dd27d77060",
       "size": 1455,
@@ -2680,10 +3121,10 @@
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/NoChatReports/NCR-Client.json",
-      "sha256": "7362e1b7d109bd37cf4c9e49bf43ccc5a95fba8d83016126922ca1da85cddf99",
-      "size": 515,
+      "sha256": "ad1db3d52c456bab0f45f2cabc9c9d66d7bc97ac821e15729f36c4c9ff9b5950",
+      "size": 514,
       "policy": "create-only",
-      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/7362e1b7__NCR-Client.json"
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/ad1db3d5__NCR-Client.json"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/NoChatReports/NCR-Common.json",
@@ -2728,11 +3169,25 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/a7193331__oritech-things.json5"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/config/particlerain/config.json",
+      "sha256": "46dc7161caf52922f533a6ca1c6ce3f48e1c473bdc1eb034a39afb4496ee0f1e",
+      "size": 988,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/46dc7161__config.json"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/config/patchouli-client.toml",
       "sha256": "d9a6d7cadb6d473cf087602d9866840d2bb7f2c16915267eb3f6fbf68d5d774d",
       "size": 1089,
       "policy": "create-only",
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/d9a6d7ca__patchouli-client.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/phonon-client.toml",
+      "sha256": "f31967a321376cbffecfd6c9b274eb5636bdf50eb2bc424e5d134d0d74ff37b5",
+      "size": 294,
+      "policy": "create-only",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/f31967a3__phonon-client.toml"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/pickupnotifier-client.toml",
@@ -2747,6 +3202,20 @@
       "size": 505,
       "policy": "sync",
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/f307605d__pickupnotifier-server.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/pingwheel.json",
+      "sha256": "6878009a9f7ca2309feb78f6884556493b6752232f7f87e12901dbb6946ab5ea",
+      "size": 410,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/6878009a__pingwheel.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/pingwheel.server.json",
+      "sha256": "821d5d12d0c096996c82d1a65349ac803adffcc25b89420a146c727fb92b381a",
+      "size": 111,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/821d5d12__pingwheel.server.json"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/refinedstorage-common.toml",
@@ -2896,6 +3365,41 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/bce5bbcd__starcatcher-server.toml"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/config/subtle_effects/blocks.toml",
+      "sha256": "10d0c342cf8325e5a9dbafaf0a923a852c8f069edbf302fc7935b41c88bd9693",
+      "size": 4582,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/10d0c342__blocks.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/subtle_effects/entities.toml",
+      "sha256": "213479a3849d344309a756e2c099eda45dc121062ed4a4aaa10becc73ffa0e6f",
+      "size": 4321,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/213479a3__entities.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/subtle_effects/environment.toml",
+      "sha256": "c9590ef4b1d42e6c7b5dc6feb83450f5aeabc562e9d3af68291b4c8af2e89841",
+      "size": 2503,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/c9590ef4__environment.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/subtle_effects/general.toml",
+      "sha256": "74bd8b71e20adc84cd23cdd59d6b239c8b19ebcabe99f9725ea098bb65f0c87f",
+      "size": 1353,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/74bd8b71__general.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/subtle_effects/items.toml",
+      "sha256": "20fb36eebeb21c9c94746da542234dda7af5d438dcecd1957b32d925d02b622e",
+      "size": 1119,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/20fb36ee__items.toml"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/config/supplementaries-client.toml",
       "sha256": "e32fd3cf10ace41701f3ce4392d94a65bcd04f7ce7389bde9b7d507368380d7b",
       "size": 8926,
@@ -2957,6 +3461,20 @@
       "size": 908,
       "policy": "sync",
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/f25ba9af__uei.json"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/vanilla_structures/placement_structure_config.json5",
+      "sha256": "10fad560389f96ec7cb04966a0948b7fe5ba126559194fc81d7e53b8fd73c7ad",
+      "size": 1938,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/10fad560__placement_structure_config.json5"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/vanilla_structures/toggle_structure_config.json5",
+      "sha256": "a50b4ca77d21ae105e68560c1af694125ea06360374c82e87f4da54b7ecfa51d",
+      "size": 1584,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/a50b4ca7__toggle_structure_config.json5"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/visualworkbench-client.toml",
@@ -3856,10 +4374,10 @@
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/resourcepacks/Workshop_RU_Translations.zip",
-      "sha256": "96142b2ec5ed4fe4237c659daba046f3aac6a2682003d5f5582fbf48aa008536",
-      "size": 108422,
+      "sha256": "bc5df95b233c92f8180e5d841acca80cd504ddca7fdf86ff119239873a5fcc26",
+      "size": 138090,
       "policy": "sync",
-      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.1/96142b2e__Workshop_RU_Translations.zip"
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/bc5df95b__Workshop_RU_Translations.zip"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/shaderpacks/BSL_v10.1.8.zip",
@@ -3870,10 +4388,10 @@
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/shaderpacks/ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2.txt",
-      "sha256": "9ea806f5f6e7deef6fb2e2051d118c531324a0911f7cd4d1163d7c462a762c97",
+      "sha256": "2da8669b41d1bec77ff2190738576b2d20fabc4740072139d89c9bb42d3cb82b",
       "size": 156,
       "policy": "create-only",
-      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/9ea806f5__ComplementaryReimagined_r5.10_EuphoriaPatches_1.11.2.txt"
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/2da8669b__ComplementaryReimagined_r5.10_EuphoriaPatches_1.11.2.txt"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/shaderpacks/ComplementaryReimagined_r5.10.zip",

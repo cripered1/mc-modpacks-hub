@@ -45,17 +45,27 @@
         "method": "LAN / Co-op",
         "note": "Запускайте игру через «▶ Играть» — профиль и оптимальный объём ОЗУ уже настроены."
       },
-      "latestVersion": "1.1.0",
+      "latestVersion": "1.1.1",
       "mandatory": true,
       "summary": "Техно-сборка вокруг Oritech",
-      "changelog": "### ➕ Добавлены моды\n- **AnimatedFrames** (`v1.8`) — Добавляет крафтовые блоки экранов и команды для вывода картинок, GIF-анимаций, видео и аудио…\n- **Chat Heads** (`v1.3.3`) — Отображает аккуратную иконку головы игрока рядом с каждым его сообщением в игровом чате. В д…\n- **Dream Displays** (`v1.10.11`) — Позволяет строить в мире настоящие экраны и смотреть видео, стримы и фильмы вместе с друзьям…\n- **Explorer's Compass** (`v26.1-3.3.0-neoforge`) — Добавляет крафтовый Компас исследователя, который позволяет выбрать нужную структуру в удобн…\n- **Explorify** (`v1.6.6`) — Добавляет коллекцию из более чем 14 атмосферных структур в ванильном стиле, делая путешестви…\n- **Geophilic** (`v3.7`) — Аккуратно преображает стандартные биомы Верхнего мира в духе ванильного Minecraft, не добавл…\n- **LuckPerms** (`v5.5.85`) — Гибкая система ролей и прав доступа для совместной игры на сервере. Позволяет аккуратно расп…\n- **Nature's Compass** (`v26.1-3.3.0-neoforge`) — Добавляет крафтовый Компас природы, позволяющий найти любой биом в мире и узнать подробную и…\n- **Particle Rain** (`v4.0.4`) — Заменяет плоские ванильные полоски дождя и снега на объёмные атмосферные частицы, реагирующи…\n- **Phonon** (`v0.4.0+mc26.1.2`) — Добавляет крафтовые колонки, переносной бумбокс, серверные плейлисты и радиостанции для совм…\n- **Ping Wheel** (`v1.12.1`) — Добавляет современную систему быстрых пингов как в кооперативных играх: одним нажатием кнопк…\n- **Subtle Effects** (`v1.15.3`) — Оживляет мир сотнями тонких визуальных деталей и микро-звуков: искры от костров и факелов, п…\n- **YUNG's Better Desert Temples** (`v26.1.2-NeoForge-5.1.1`) — Полностью перестраивает пустынные пирамиды в масштабные многоуровневые гробницы с загадками…\n- **YUNG's Better Dungeons** (`v26.1.2-NeoForge-6.1.1`) — Полностью перерабатывает подземные сокровищницы Minecraft, превращая скучные комнаты со спав…\n- **YUNG's Better Jungle Temples** (`v26.1.2-NeoForge-4.1.1`) — Превращает скромный храм в джунглях в захватывающий древний лабиринт с обновлённой архитекту…\n- **YUNG's Better Mineshafts** (`v26.1.2-NeoForge-6.1.1`) — Кардинально обновляет заброшенные шахты, превращая однообразные коридоры в разветвлённую сет…\n- **YUNG's Better Nether Fortresses** (`v26.1.2-NeoForge-4.1.1`) — Полностью перестраивает адские крепости в Незере, делая их масштабными цитаделями из трёх зо…\n- **YUNG's Better Ocean Monuments** (`v26.1.2-NeoForge-5.1.1`) — Полностью перестраивает подводные крепости, превращая их в величественные многозальные океан…\n- **YUNG's Better Strongholds** (`v26.1.2-NeoForge-6.1.1`) — Делает крепость Края масштабным и запоминающимся приключением перед финальной битвой с драко…\n- **YUNG's Better Witch Huts** (`v26.1.2-NeoForge-5.1.1`) — Обновляет болотные хижины ведьм, превращая однотипные ванильные домики в атмосферные пристан…\n- *Библиотеки (+4): Cristel Lib, Fzzy Config, kotlinforforge, YUNG's API*\n\n### ⚙️ Конфиги, баланс и механики\n- Обновлены конфиги (10): `fancytabsections-client.toml`, `libtooltips-client.toml`, `selling_bin-client.toml`, `selling_bin-server.toml`, `starcatcher-client.toml` и ещё 5\n\n### 🌐 Русские переводы и витрина\n- Перевод RU: RU-перевод через агента (61 namespaces, 8412 строк + 191 файлов ассетов)\n- Обновлены категории, иконки и RU-справки в витрине «Состав сборки»",
-      "updatedAt": "2026-12-04T16:03:33Z",
-      "releaseTag": "oritech-26.1.2-v1.1.0",
-      "releaseManifestUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/manifest-v1.1.0.json",
+      "changelog": "### ⚙️ Конфиги, баланс и механики\n- Обновлены конфиги (77): `betterdeserttemples-neoforge-26_1.toml`, `betterdeserttemples/neoforge-26_1/armorstands.json`, `betterdeserttemples/neoforge-26_1/itemframes.json`, `betterdeserttemples/neoforge-26_1/README.txt`, `betterdeserttemples/README.txt` и ещё 72\n\n### 🌐 Русские переводы и витрина\n- Обновлён RU-оверлей `Workshop_RU_Translations.zip` (RU-перевод через агента (9 namespaces, 949 строк))\n- Обновлены категории, иконки и RU-справки в витрине «Состав сборки»",
+      "updatedAt": "2026-12-04T16:30:24Z",
+      "releaseTag": "oritech-26.1.2-v1.1.1",
+      "releaseManifestUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/manifest-v1.1.1.json",
       "manifestPath": "packs/oritech-26.1.2/manifest.json",
-      "fileCount": 238,
-      "totalBytes": 245560844,
+      "fileCount": 312,
+      "totalBytes": 245854900,
       "versions": [
+        {
+          "version": "1.1.1",
+          "releaseTag": "oritech-26.1.2-v1.1.1",
+          "updatedAt": "2026-12-04T16:30:24Z",
+          "changelog": "### ⚙️ Конфиги, баланс и механики\n- Обновлены конфиги (77): `betterdeserttemples-neoforge-26_1.toml`, `betterdeserttemples/neoforge-26_1/armorstands.json`, `betterdeserttemples/neoforge-26_1/itemframes.json`, `betterdeserttemples/neoforge-26_1/README.txt`, `betterdeserttemples/README.txt` и ещё 72\n\n### 🌐 Русские переводы и витрина\n- Обновлён RU-оверлей `Workshop_RU_Translations.zip` (RU-перевод через агента (9 namespaces, 949 строк))\n- Обновлены категории, иконки и RU-справки в витрине «Состав сборки»",
+          "manifestPath": "packs/oritech-26.1.2/history/manifest-v1.1.1.json",
+          "releaseManifestUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/manifest-v1.1.1.json",
+          "fileCount": 312,
+          "totalBytes": 245854900
+        },
         {
           "version": "1.1.0",
           "releaseTag": "oritech-26.1.2-v1.1.0",
@@ -81,5 +91,5 @@
   ],
   "hubSha256": "5fe40c2211e362f683847a417c56fb8e480fa162b5dda85caedee6339ee3905f",
   "hubChangelog": "### Исправления и надёжность самообновления (v3.3.1)\n- Исправлена критическая потеря UTF-8 BOM у HubLauncher.ps1 при сборке архива (из-за чего PowerShell 5.1 падал с ParserError на кириллице после автообновления).\n- Добавлена жёсткая preflight-проверка UTF-8 BOM и синтаксиса PowerShell 5.1 при сборке ZIP и перед заменой файлов.\n- Полностью убрано лишнее окно PowerShell / Windows Terminal после самообновления: скрытый перезапуск через ProcessStartInfo (CreateNoWindow = true) + автоматическое отсоединение видимой консоли при обновлении со старых версий (3.1.0 / 3.2.x).\n- Добавлен health-check после перезапуска с автоматическим откатом на предыдущую рабочую версию при сбое запуска.\n- Friends Modpack Hub.exe теперь показывает понятное сообщение об ошибке при мгновенном сбое запуска вместо молчаливого закрытия.",
-  "updatedAt": "2026-12-04T16:03:33Z"
+  "updatedAt": "2026-12-04T16:30:24Z"
 }
