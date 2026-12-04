@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "packId": "oritech-26.1.2",
   "versionId": "Oritech-26.1.2-NeoForge",
-  "packVersion": "1.0.1",
+  "packVersion": "1.1.0",
   "name": "Oritech 26.1.2 · Co-op",
   "mcVersion": "26.1.2",
   "loaderType": "neoforge",
@@ -15,15 +15,23 @@
     "shadersRecommendedMB": 10240,
     "maxRecommendedMB": 14336
   },
-  "modCount": 85,
+  "modCount": 109,
   "shaderCount": 4,
   "resourcepackCount": 1,
+  "managedResourcePacks": {
+    "order": [
+      "file/Workshop_RU_Translations.zip"
+    ],
+    "required": [
+      "file/Workshop_RU_Translations.zip"
+    ]
+  },
   "tags": [],
   "highlights": [
     {
       "icon": "🧩",
       "title": "Состав сборки",
-      "text": "AdvancedLootInfo, Advancement Plaques, AppleSkin, Aquaculture 2, BadOptimizations, Better Advancements, BetterF3 и ещё 78 модов + 4 шейдерпак(ов)."
+      "text": "AnimatedFrames, AdvancedLootInfo, Advancement Plaques, AppleSkin, Aquaculture 2, BadOptimizations, Better Advancements и ещё 102 модов + 4 шейдерпак(ов)."
     },
     {
       "icon": "🛡️",
@@ -38,6 +46,28 @@
   ],
   "contents": {
     "mods": [
+      {
+        "file": "[AF]AnimatedFrames-1.8-neoforge-26.1.2.jar",
+        "modId": "animatedframes",
+        "name": "AnimatedFrames",
+        "version": "1.8",
+        "category": "Декор и строительство",
+        "desc": "Добавляет крафтовые блоки экранов и команды для вывода картинок, GIF-анимаций, видео и аудио прямо в игровом мире или поверх экрана игрока. Блоки экранов автоматически объединяются в полотна до 32×32 с синхронным 3D-звуком для всех друзей.",
+        "features": [
+          "Вывод картинок PNG/JPG, гифок GIF, видео MP4/WEBM и аудио на стены базы",
+          "Соседние блоки экранов сливаются в единый большой экран до 32×32",
+          "Подходит для декора, анимированных постеров и эффектных ивент-катсцен"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/mAbDCyw6/images/eccaca94cd2025ce7d02247deaf8e53d4ae46816_350.webp",
+          "https://cdn.modrinth.com/data/mAbDCyw6/images/bb048373d6ffad81a857ac45e6d92165bebb988f.gif",
+          "https://cdn.modrinth.com/data/mAbDCyw6/images/d7a2b7555f4f0e8b8abbb3e02e9adca7e5708527.gif",
+          "https://cdn.modrinth.com/data/mAbDCyw6/images/6101e99d5d1a08caf2a7c54d290d99e976dbfa40.gif"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/mAbDCyw6/74a82e58dea3dfe66207b816080cdd5dd7ec01b8_96.webp",
+        "url": "https://modrinth.com/mod/animated-frames",
+        "size": 430740
+      },
       {
         "file": "AdvancedCoreInfo-neoforge-26.1.2-1.6.0.jar",
         "modId": "aci",
@@ -293,6 +323,28 @@
         "size": 374711
       },
       {
+        "file": "chat_heads-1.3.3-neoforge-26.1.jar",
+        "modId": "chat_heads",
+        "name": "Chat Heads",
+        "version": "1.3.3",
+        "category": "Кооп и общение",
+        "desc": "Отображает аккуратную иконку головы игрока рядом с каждым его сообщением в игровом чате. В дружном коопе сразу видно, кто именно написал в чат, даже не вчитываясь в ники.",
+        "features": [
+          "Миниатюра скина игрока рядом с каждым сообщением в чате",
+          "Гибкая настройка расположения иконки через встроенное меню Cloth Config",
+          "Почти не влияет на FPS и работает на любых серверах и в локальной сети"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/Wb5oqrBJ/images/fd0ce2a3eeff2bfb68e0cac9bcd5f116202e2427.png",
+          "https://cdn.modrinth.com/data/Wb5oqrBJ/images/cdc4ed5d0e7d341ba07785a666a686fe21ed9b8c_350.webp",
+          "https://cdn.modrinth.com/data/Wb5oqrBJ/images/f91872038d1499978e27f1f81684e41cb32db8e9.png",
+          "https://cdn.modrinth.com/data/Wb5oqrBJ/images/ed15c6b729d0611ae8bdb9ee8ef85994c6cb8e38_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/Wb5oqrBJ/icon.png",
+        "url": "https://modrinth.com/mod/chat-heads",
+        "size": 101477
+      },
+      {
         "file": "Chunky-NeoForge-1.5.66.jar",
         "modId": "chunky",
         "name": "Chunky",
@@ -384,6 +436,26 @@
         "size": 257903
       },
       {
+        "file": "cristellib-neoforge-26.1.2-3.1.13.jar",
+        "modId": "cristellib",
+        "name": "Cristel Lib",
+        "version": "3.1.13",
+        "category": "Библиотеки и ядра",
+        "desc": "Техническая библиотека для гибкой настройки генерации структур и встроенных датапаков. В этой сборке раскрывает удобную настройку структур Explorify, позволяя точно сбалансировать их частоту появления в мире.",
+        "features": [
+          "Позволяет тонко сбалансировать частоту и набор структур Explorify в мире",
+          "Работает в фоне и не требует дополнительных действий от игроков"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/cl223EMc/images/82425cf2a9a450e80caec928d7ef2c1f1881bac3_350.webp",
+          "https://cdn.modrinth.com/data/cl223EMc/images/dff51d0855ae4ed90adee6c3d26c1abfc0ea7a63_350.webp",
+          "https://cdn.modrinth.com/data/cl223EMc/images/2c12e75d863fe5f5774881c3515576b97664a886_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/cl223EMc/22b1072af55724911840b93a30cf8d3b3fc514bf_96.webp",
+        "url": "https://modrinth.com/mod/cristel-lib",
+        "size": 581554
+      },
+      {
         "file": "curios-neoforge-15.0.0+26.1.2.jar",
         "modId": "curios",
         "name": "Curios API",
@@ -399,6 +471,29 @@
         "iconUrl": "https://cdn.modrinth.com/data/vvuO3ImH/2a7323ca80849de0bcb50299e18acdf8bf394682.png",
         "url": "https://modrinth.com/mod/curios",
         "size": 441630
+      },
+      {
+        "file": "dreamdisplays-neoforge-26.1.2-1.10.11.jar",
+        "modId": "dreamdisplays",
+        "name": "Dream Displays",
+        "version": "1.10.11",
+        "category": "Кооп и общение",
+        "desc": "Позволяет строить в мире настоящие экраны и смотреть видео, стримы и фильмы вместе с друзьями прямо в Minecraft. Поддерживает YouTube (до 4K без рекламы), Twitch, Kick, Vimeo, Bilibili и прямые ссылки с объёмным 3D-звуком и синхронизацией воспроизведения.",
+        "features": [
+          "Совместный просмотр YouTube, Twitch и стримов на экранах любого размера прямо на базе",
+          "Синхронизация для всех друзей в режимах Watch Party и Broadcast",
+          "Пространственный 3D-звук с регулировкой громкости до 200% и картинка в картинке",
+          "Удобный поиск видео, настройка яркости и полное меню на русском языке"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/4IIKQyBu/images/c4909243843cfcfb722674dfa07a2545fb2145b2_350.webp",
+          "https://cdn.modrinth.com/data/4IIKQyBu/images/cfdd709c196d1980a11c3dea4ff291cc386e62c5_350.webp",
+          "https://cdn.modrinth.com/data/4IIKQyBu/images/8e6270ea4e410d792d0803b3492aec35c3515550_350.webp",
+          "https://cdn.modrinth.com/data/4IIKQyBu/images/8e6e415bacd688f39a68a887eb64e98da67c5516_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/4IIKQyBu/a5de1fa99c1130c1021e1a83c51e7578f58904ff_96.webp",
+        "url": "https://modrinth.com/mod/dreamdisplays",
+        "size": 26757979
       },
       {
         "file": "dummmmmmy-26.1.2-3.0.1-neoforge.jar",
@@ -460,6 +555,49 @@
         "iconUrl": "https://cdn.modrinth.com/data/4H6sumDB/437130f3f10997f720ff0b788cb24cde3b3b8541.png",
         "url": "https://modrinth.com/mod/euphoria-patches",
         "size": 5331451
+      },
+      {
+        "file": "ExplorersCompass-26.1-3.3.0-neoforge.jar",
+        "modId": "explorerscompass",
+        "name": "Explorer's Compass",
+        "version": "26.1-3.3.0-neoforge",
+        "category": "Приключения и данжи",
+        "desc": "Добавляет крафтовый Компас исследователя, который позволяет выбрать нужную структуру в удобном меню и точно указывает к ней путь. Поддерживает как ванильные постройки, так и все новые данжи YUNG's и структуры Explorify, показывая статус поиска и расстояние прямо на экране.",
+        "features": [
+          "Поиск любых структур мира — ванильных, всех данжей YUNG's и построек Explorify",
+          "Удобное меню выбора по ПКМ и быстрый сброс компаса через Shift+ПКМ",
+          "Отображение названия структуры, координат и дистанции прямо на экране",
+          "Полностью переведён на русский язык"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/RV1qfVQ8/images/4e701b15485b8739871047de1cf81f75920d3b7c_350.webp",
+          "https://cdn.modrinth.com/data/RV1qfVQ8/images/b55e4284984fd0cfb4190a0d9d1e0e302bdb85e9_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/RV1qfVQ8/8f36254e98a4caa95684fcf4dbe72c2264c98cfc.png",
+        "url": "https://modrinth.com/mod/explorers-compass",
+        "size": 171903
+      },
+      {
+        "file": "Explorify v1.6.6.mod.jar",
+        "modId": "explorify",
+        "name": "Explorify",
+        "version": "1.6.6",
+        "category": "Приключения и данжи",
+        "desc": "Добавляет коллекцию из более чем 14 атмосферных структур в ванильном стиле, делая путешествия по миру гораздо живее. Во время прогулок можно встретить уютные таверны, сторожевые башни, придорожные лагеря, мавзолеи, пустынные святилища и даже затонувшие корабли в Энде.",
+        "features": [
+          "Более 14 новых структур: таверны, башни, лагеря, фермы, руины и пирамиды бесплодных земель",
+          "Новые точки интереса не только в Верхнем мире, но и в Незере и Энде",
+          "Ванильный стиль постройки и совместимость с персональным лутом Lootr"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/HSfsxuTo/images/eb4e6ce983ce1c2fef7eb07fbfba3a3fa30ac491_350.webp",
+          "https://cdn.modrinth.com/data/HSfsxuTo/images/a11ae996a750a8881b029fa26b88367eed510955_350.webp",
+          "https://cdn.modrinth.com/data/HSfsxuTo/images/3299eba2e77e49ae812bd81e766eb1bb0af5f261_350.webp",
+          "https://cdn.modrinth.com/data/HSfsxuTo/images/278adc1fef24355d7160e532457ce13526a671a2_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/HSfsxuTo/e036a417f857abd937326db5c131296ad88bad5b_96.webp",
+        "url": "https://modrinth.com/mod/explorify",
+        "size": 775401
       },
       {
         "file": "ferritecore-9.0.0-neoforge.jar",
@@ -573,6 +711,27 @@
         "size": 935257
       },
       {
+        "file": "fzzy_config-0.7.7+26.1+neoforge.jar",
+        "modId": "fzzy_config",
+        "name": "Fzzy Config",
+        "version": "0.7.7+26.1+neoforge",
+        "category": "Библиотеки и ядра",
+        "desc": "Современная библиотека конфигурации с автоматическими графическими экранами настроек и синхронизацией параметров между сервером и клиентом. В этой сборке служит обязательным ядром для меню настроек Subtle Effects.",
+        "features": [
+          "Обеспечивает удобное внутриигровое меню настроек для Subtle Effects",
+          "Поддерживает быстрый поиск по параметрам и почти полностью переведена на русский"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/hYykXjDp/images/b527e17d868594327d39f49786f9ec71d882625c_350.webp",
+          "https://cdn.modrinth.com/data/hYykXjDp/images/f4ad79b0f5c3b7ed391f068f3ffd82aa5711d5b2_350.webp",
+          "https://cdn.modrinth.com/data/hYykXjDp/images/13612c565ce0dc43567af4cbd97f1309fc20e075_350.webp",
+          "https://cdn.modrinth.com/data/hYykXjDp/images/571f003721e469b25e5fccbc82431dfe98ac8a9a_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/hYykXjDp/11f469b1bf1f201a95c2e3ddc09ca47d85c3ed53.png",
+        "url": "https://modrinth.com/mod/fzzy-config",
+        "size": 2348328
+      },
+      {
         "file": "geckolib-neoforge-26.1.2-5.5.3.jar",
         "modId": "geckolib",
         "name": "GeckoLib 5",
@@ -589,6 +748,28 @@
         "iconUrl": "https://cdn.modrinth.com/data/8BmcQJ2H/012d1aadbc754995de66e8c149a56aa10b63fe05_96.webp",
         "url": "https://modrinth.com/mod/geckolib",
         "size": 663162
+      },
+      {
+        "file": "Geophilic v3.7.mod.jar",
+        "modId": "geophilic",
+        "name": "Geophilic",
+        "version": "3.7",
+        "category": "Генерация мира",
+        "desc": "Аккуратно преображает стандартные биомы Верхнего мира в духе ванильного Minecraft, не добавляя чужеродных блоков и не ломая баланс. В лесах и полях появляются поваленные деревья, пни, валуны, мшистые поляны, кусты и более высокие удобные кроны.",
+        "features": [
+          "Живые ванильные биомы с поваленными стволами, пнями, валунами и кустами",
+          "Более высокие деревья — удобно бегать и ездить верхом сквозь лес",
+          "Сохраняет чистую палитру и атмосферу Minecraft без лишнего визуального шума"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/hl5OLM95/images/db71b9690f91fa307c92ca986cdee17c3015d6b3_350.webp",
+          "https://cdn.modrinth.com/data/hl5OLM95/images/87c4cf598a85443d1b2f6434f073148a1749374f_350.webp",
+          "https://cdn.modrinth.com/data/hl5OLM95/images/605043568323e11d5918750798bd0b79dd2412dc_350.webp",
+          "https://cdn.modrinth.com/data/hl5OLM95/images/de6e7a81e7479cdfb6363247fbb4e5b41c9496c0_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/hl5OLM95/6846fa80f84d2baa0dd07f8ee65b6f10bf223a84_96.webp",
+        "url": "https://modrinth.com/mod/geophilic",
+        "size": 1115993
       },
       {
         "file": "Highlighter-26.1.2-neoforge-1.2.1.jar",
@@ -709,6 +890,22 @@
         "size": 87795
       },
       {
+        "file": "kotlinforforge-6.5.0-all.jar",
+        "modId": "kotlinforforge",
+        "name": "kotlinforforge",
+        "version": "?",
+        "category": "Библиотеки и ядра",
+        "desc": "Техническая библиотека-загрузчик языка Kotlin для NeoForge, предоставляющая стандартную среду выполнения модам, написанным на Kotlin. В этой сборке необходима для корректной работы Fzzy Config и зависимых от него модов.",
+        "features": [
+          "Обеспечивает запуск Fzzy Config и других модов на языке Kotlin",
+          "Работает незаметно в фоне и не добавляет предметов в игру"
+        ],
+        "gallery": [],
+        "iconUrl": "https://cdn.modrinth.com/data/ordsPcFz/064b8f129b776eb303f7f8b1a610e21d153c74b9_96.webp",
+        "url": "https://modrinth.com/mod/kotlin-for-forge",
+        "size": 7311078
+      },
+      {
         "file": "kreno-neoforge-26.1.2-26.3.2-26.1.2.jar",
         "modId": "kreno",
         "name": "Krypton Reno",
@@ -790,6 +987,23 @@
         "iconUrl": "https://cdn.modrinth.com/data/EltpO5cN/3dc915eb1bbcd65654c17eb3870de4aba055d0c6_96.webp",
         "url": "https://modrinth.com/mod/lootr",
         "size": 1514826
+      },
+      {
+        "file": "LuckPerms-NeoForge-5.5.85.jar",
+        "modId": "luckperms",
+        "name": "LuckPerms",
+        "version": "5.5.85",
+        "category": "Кооп и общение",
+        "desc": "Гибкая система ролей и прав доступа для совместной игры на сервере. Позволяет аккуратно распределять возможности команд, экранов Dream Displays, радио и других модов между ведущим и друзьями.",
+        "features": [
+          "Разграничение ролей и прав доступа для участников кооперативного сервера",
+          "Прозрачные правила использования общих экранов, команд и серверных функций",
+          "Работает незаметно на стороне сервера и не нагружает игру"
+        ],
+        "gallery": [],
+        "iconUrl": "https://cdn.modrinth.com/data/Vebnzrzj/90943902cc650e95b167265b8f2d7c893f82c8f4_96.webp",
+        "url": "https://modrinth.com/mod/luckperms",
+        "size": 1475769
       },
       {
         "file": "mcw-bridges-3.1.2-mc26.1neoforge.jar",
@@ -892,6 +1106,27 @@
         "iconUrl": "https://cdn.modrinth.com/data/aC3cM3Vq/6c0eaa4e60a9c87f4766f222ff63286f09da32c0_96.webp",
         "url": "https://modrinth.com/mod/mouse-tweaks",
         "size": 74445
+      },
+      {
+        "file": "NaturesCompass-26.1-3.3.0-neoforge.jar",
+        "modId": "naturescompass",
+        "name": "Nature's Compass",
+        "version": "26.1-3.3.0-neoforge",
+        "category": "Приключения и данжи",
+        "desc": "Добавляет крафтовый Компас природы, позволяющий найти любой биом в мире и узнать подробную информацию о нём. Отлично работает в паре с Компасом исследователя, помогая быстро добираться до нужных болот, джунглей, пустынь, грибных островов и океанов.",
+        "features": [
+          "Мгновенный поиск любого ванильного и модового биома по удобному меню на ПКМ",
+          "Показывает координаты, расстояние и статус поиска прямо на экране",
+          "Сброс цели через Shift+ПКМ и полный встроенный перевод на русский язык"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/fPetb5Kh/images/5040466f2a4552e12a317ee0030de06619b71c46_350.webp",
+          "https://cdn.modrinth.com/data/fPetb5Kh/images/70122d266aaf4bd17bda6326187c962e910d938f_350.webp",
+          "https://cdn.modrinth.com/data/fPetb5Kh/images/b02df817817d8414f331cedaeb3f1d5ac2726bf2_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/fPetb5Kh/95e4110a4cf600843c4ba9d545cc1b60e2c00eaa.png",
+        "url": "https://modrinth.com/mod/natures-compass",
+        "size": 225441
       },
       {
         "file": "netherportalfix-neoforge-26.1-26.1.0.1.jar",
@@ -1000,6 +1235,28 @@
         "size": 398979
       },
       {
+        "file": "particlerain-4.0.4+26.1-neoforge.jar",
+        "modId": "particlerain",
+        "name": "Particle Rain",
+        "version": "4.0.4",
+        "category": "Шейдеры и графика",
+        "desc": "Заменяет плоские ванильные полоски дождя и снега на объёмные атмосферные частицы, реагирующие на ветер. Добавляет песчаные бури в пустынях, стелющийся туман после ливня, потёки капель по стенам и круги от дождя на поверхности воды.",
+        "features": [
+          "Объёмный косой дождь и плавный снегопад, усиливающиеся во время грозы",
+          "Песчаные бури в пустынях, атмосферный туман и капли, стекающие по стенам",
+          "Настройка плотности и любых эффектов прямо в игре командой /particlerain"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/nrikgvxm/images/f2c6adb15f6e20529a018cec992de390d5c0c15c.gif",
+          "https://cdn.modrinth.com/data/nrikgvxm/images/7022231f3fe77219004b9f4c5048eebf91965afb_350.webp",
+          "https://cdn.modrinth.com/data/nrikgvxm/images/1908ca46743f6e4c82b04eb93c991dfca734a43e_350.webp",
+          "https://cdn.modrinth.com/data/nrikgvxm/images/791d2bd8057572a0745517f5adbedb957cd96aab_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/nrikgvxm/e637304d1bec07c39e833d810aa4bdbb9703bf95_96.webp",
+        "url": "https://modrinth.com/mod/particle-rain",
+        "size": 625382
+      },
+      {
         "file": "patchouli-neoforge-26.1-94.jar",
         "modId": "patchouli",
         "name": "Patchouli",
@@ -1038,6 +1295,28 @@
         "size": 1154396
       },
       {
+        "file": "phonon-neoforge-26.1.2-0.4.0+mc26.1.2.jar",
+        "modId": "phonon",
+        "name": "Phonon",
+        "version": "0.4.0+mc26.1.2",
+        "category": "Кооп и общение",
+        "desc": "Добавляет крафтовые колонки, переносной бумбокс, серверные плейлисты и радиостанции для совместного прослушивания музыки в полной синхронизации. Звук распространяется в пространстве, приглушается стенами и водой, реагирует на редстоун и заставляет попугаев и тихонь танцевать.",
+        "features": [
+          "Колонки для базы и переносной бумбокс, который играет прямо в инвентаре",
+          "Поиск треков по названию, вставка ссылок, общие плейлисты и радиостанции между измерениями",
+          "Реалистичное затухание звука за стенами и под водой, а также управление редстоуном"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/eQMs1sDd/images/ee3926a3584b177a35202fc01e9205c893c5b48e_350.webp",
+          "https://cdn.modrinth.com/data/eQMs1sDd/images/594770bc37a5544a02e4a6afb71d80f4e7bf8bf4_350.webp",
+          "https://cdn.modrinth.com/data/eQMs1sDd/images/c59b6f567ac6c1235a0c6832e44b7a0cc36a08e7_350.webp",
+          "https://cdn.modrinth.com/data/eQMs1sDd/images/b94447e6bb6c73d7621c43b3892a38ebbb1407a6_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/eQMs1sDd/965e4219b325f7af7a451e6ef79c4c5d44c66284_96.webp",
+        "url": "https://modrinth.com/mod/phonon",
+        "size": 455093
+      },
+      {
         "file": "PickUpNotifier-v26.1.1-mc26.1.x-NeoForge.jar",
         "modId": "pickupnotifier",
         "name": "Pick Up Notifier",
@@ -1057,6 +1336,26 @@
         "iconUrl": "https://cdn.modrinth.com/data/ZX66K16c/769d7c843339981c1f8e5eec5ff983294a3671fb_96.webp",
         "url": "https://modrinth.com/mod/pick-up-notifier",
         "size": 76869
+      },
+      {
+        "file": "Ping-Wheel-1.12.1-neoforge-26.1.2.jar",
+        "modId": "pingwheel",
+        "name": "Ping Wheel",
+        "version": "1.12.1",
+        "category": "Кооп и общение",
+        "desc": "Добавляет современную систему быстрых пингов как в кооперативных играх: одним нажатием кнопки можно подсветить друзьям точку на местности, моба, руду или выброшенный предмет. Метки видны сквозь блоки с дистанцией и иконкой объекта.",
+        "features": [
+          "Мгновенная подсветка врагов, ресурсов, сундуков и точек сбора для всей команды",
+          "Отображение расстояния, направления и иконки отмеченного предмета прямо на экране",
+          "Настройка громкости, длительности и каналов пингов через /pingwheel config"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/QQXAdCzh/images/159a5c71986885492fd910ba5baaa5d02e80cf8b_350.webp",
+          "https://cdn.modrinth.com/data/QQXAdCzh/images/2c155a7af78d66174afcc1adc7efdbc8eefa05be_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/QQXAdCzh/6d15088ddd1e07abcba1a2e796d1f9c7a3138b1d_96.webp",
+        "url": "https://modrinth.com/mod/ping-wheel",
+        "size": 154952
       },
       {
         "file": "polymorph_plus-neoforge-1.5.1+26.1.2.jar",
@@ -1466,6 +1765,29 @@
         "size": 4637496
       },
       {
+        "file": "SubtleEffects-neoforge-26.1.2-1.15.3.jar",
+        "modId": "subtle_effects",
+        "name": "Subtle Effects",
+        "version": "1.15.3",
+        "category": "Шейдеры и графика",
+        "desc": "Оживляет мир сотнями тонких визуальных деталей и микро-звуков: искры от костров и факелов, пар от дождя на лаве, облачка пыли при беге, следы слизи, храп спящих жителей и сердцебиение при низком здоровье. Каждый эффект можно гибко включать и настраивать прямо в игре.",
+        "features": [
+          "Искры от огня и факелов, реалистичный дым, брызги воды и светлячки в кустах",
+          "Живые детали у мобов и игроков: пыль из-под ног, пух при стрижке овец, шлейф слизи",
+          "Звук сердцебиения на малом ХП и урчание живота при сильном голоде",
+          "Встроенное отсечение невидимых частиц и удобное меню отключения любого эффекта"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/4q8UOK1d/images/e1c7495140bc8254b2909d75b22c7251c8d49c4f_350.webp",
+          "https://cdn.modrinth.com/data/4q8UOK1d/images/1c367455f07b01c39b21f9da373390a17ffb83a7_350.webp",
+          "https://cdn.modrinth.com/data/4q8UOK1d/images/26afc1fc31f28c4d3ebe83090c5c1f8a04f30548_350.webp",
+          "https://cdn.modrinth.com/data/4q8UOK1d/images/a1aea8664808c595580e174c3dc83dc774755a60_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/4q8UOK1d/8a5d3febe9a9badba435a3f66a49668d04ada01f_96.webp",
+        "url": "https://modrinth.com/mod/subtle-effects",
+        "size": 3532464
+      },
+      {
         "file": "supermartijn642configlib-1.1.8-neoforge-mc26.1.jar",
         "modId": "supermartijn642configlib",
         "name": "SuperMartijn642's Config Library",
@@ -1696,6 +2018,198 @@
         "iconUrl": "https://cdn.modrinth.com/data/NcUtCpym/354080f65407e49f486fcf9c4580e82c45ae63b8_96.webp",
         "url": "https://modrinth.com/mod/xaeros-world-map",
         "size": 1447790
+      },
+      {
+        "file": "YungsApi-26.1.2-NeoForge-6.1.3.jar",
+        "modId": "yungsapi",
+        "name": "YUNG's API",
+        "version": "26.1.2-NeoForge-6.1.3",
+        "category": "Библиотеки и ядра",
+        "desc": "Обязательная техническая библиотека-ядро для всей линейки улучшенных структур YUNG's. Отвечает за быструю генерацию сложных подземелий, корректную работу команды поиска структур и аккуратное встраивание данжей в рельеф.",
+        "features": [
+          "Обязательная основа для всех 5 модов YUNG's на данжи, шахты, крепости и храмы",
+          "Работает автоматически в фоне и не требует настройки игроком"
+        ],
+        "gallery": [],
+        "iconUrl": "https://cdn.modrinth.com/data/Ua7DFN59/0fab1c351bf00926a8e1c91dc64b7c88832c3e1f_96.webp",
+        "url": "https://modrinth.com/mod/yungs-api",
+        "size": 439024
+      },
+      {
+        "file": "YungsBetterDesertTemples-26.1.2-NeoForge-5.1.1.jar",
+        "modId": "betterdeserttemples",
+        "name": "YUNG's Better Desert Temples",
+        "version": "26.1.2-NeoForge-5.1.1",
+        "category": "Приключения и данжи",
+        "desc": "Полностью перестраивает пустынные пирамиды в масштабные многоуровневые гробницы с загадками, паркуром, ловушками и испытаниями. В глубине храма искателей приключений ждёт проклятие фараона и богатая сокровищница с ценной добычей.",
+        "features": [
+          "Грандиозные многоуровневые пирамиды с уникальными залами, загадками и ловушками",
+          "Атмосферные сражения со стражами гробницы и уникальное испытание фараона",
+          "Индивидуальный лут в сундуках для каждого друга через Lootr и точный поиск по Explorer's Compass"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/XNlO7sBv/images/9ba03b420d8ceb71997a4eab91905732c0e37a06_350.webp",
+          "https://cdn.modrinth.com/data/XNlO7sBv/images/1b5d96197b21ed82af083695330c579e12e40d25_350.webp",
+          "https://cdn.modrinth.com/data/XNlO7sBv/images/5ebdaf2839029b3172dbfb042ff66aa3dfb5a847_350.webp",
+          "https://cdn.modrinth.com/data/XNlO7sBv/images/340976c573f9aa007f150dd8e4b5f9c568b5012d_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/XNlO7sBv/32fc82949e922ad9281ac9a8fe965afc04261848_96.webp",
+        "url": "https://modrinth.com/mod/yungs-better-desert-temples",
+        "size": 902000
+      },
+      {
+        "file": "YungsBetterDungeons-26.1.2-NeoForge-6.1.1.jar",
+        "modId": "betterdungeons",
+        "name": "YUNG's Better Dungeons",
+        "version": "26.1.2-NeoForge-6.1.1",
+        "category": "Приключения и данжи",
+        "desc": "Полностью перерабатывает подземные сокровищницы Minecraft, превращая скучные комнаты со спавнерами в полноценные многоуровневые подземелья. Добавляет катакомбы, крепости нежити и мрачные паучьи пещеры с ловушками, секретами и ценным лутом.",
+        "features": [
+          "Три новых типа крупных подземелий: катакомбы, крепости нежити и паучьи пещеры",
+          "Атмосферные комнаты со скрытыми проходами, ловушками и наградами",
+          "В коопе каждый друг получает собственный лут в сундуках благодаря Lootr"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/o1C1Dkj5/images/45d0d4d902aac0cdda4db45f92a9470429f1fd8a_350.webp",
+          "https://cdn.modrinth.com/data/o1C1Dkj5/images/4efef54c35e02be3df44598dfe3e6babf145ab25_350.webp",
+          "https://cdn.modrinth.com/data/o1C1Dkj5/images/1a3ee86e7269bd3703d8ece03cf897b70d2188df_350.webp",
+          "https://cdn.modrinth.com/data/o1C1Dkj5/images/30252f3a39f459bcbf98926baad798590d35c17c_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/o1C1Dkj5/9b54b2d932a5a5b6565c93814935c04902f3179b_96.webp",
+        "url": "https://modrinth.com/mod/yungs-better-dungeons",
+        "size": 782207
+      },
+      {
+        "file": "YungsBetterJungleTemples-26.1.2-NeoForge-4.1.1.jar",
+        "modId": "betterjungletemples",
+        "name": "YUNG's Better Jungle Temples",
+        "version": "26.1.2-NeoForge-4.1.1",
+        "category": "Приключения и данжи",
+        "desc": "Превращает скромный храм в джунглях в захватывающий древний лабиринт с обновлённой архитектурой, загадками и хитрыми ловушками. Прохождение храма требует внимательности, но щедро вознаграждает исследователей в тайной сокровищнице.",
+        "features": [
+          "Полностью новая архитектура древних храмов, утопающих в лианах джунглей",
+          "Интерактивные головоломки с редстоуном, ловушки и скрытые комнаты",
+          "Ценный лут в сокровищнице с индивидуальным открытием через Lootr"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/z9Ve58Ih/images/a117c045615cda0771d7fa6729be69528c6c6150_350.webp",
+          "https://cdn.modrinth.com/data/z9Ve58Ih/images/7625f92b9da7935bb1cd1d05c1895241acae270f_350.webp",
+          "https://cdn.modrinth.com/data/z9Ve58Ih/images/4293721319588d0a00370fd19dfef68d3eb8df7b_350.webp",
+          "https://cdn.modrinth.com/data/z9Ve58Ih/images/80785587f99c6fcba4de0981a5bbab388e945be3_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/z9Ve58Ih/a142b7d112fe6812592de7db2d2badb1398100a7_96.webp",
+        "url": "https://modrinth.com/mod/yungs-better-jungle-temples",
+        "size": 793878
+      },
+      {
+        "file": "YungsBetterMineshafts-26.1.2-NeoForge-6.1.1.jar",
+        "modId": "bettermineshafts",
+        "name": "YUNG's Better Mineshafts",
+        "version": "26.1.2-NeoForge-6.1.1",
+        "category": "Приключения и данжи",
+        "desc": "Кардинально обновляет заброшенные шахты, превращая однообразные коридоры в разветвлённую сеть туннелей с 13 биомными вариациями. Внутри встречаются старые мастерские, подвалы, рудные жилы в тупиках и вагонетки с добычей.",
+        "features": [
+          "13 уникальных стилей шахт под разные биомы, включая редкие грибные шахты",
+          "Заброшенные мастерские, погреба, мосты и богатые рудные тупики",
+          "Вагонетки с индивидуальным лутом для каждого игрока через Lootr"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/HjmxVlSr/images/c7e1ce6a2349020210f1bfdff1782fc70b4b01d3_350.webp",
+          "https://cdn.modrinth.com/data/HjmxVlSr/images/cfc69b8fdbff94a34a72e7516c65482e5f096bde_350.webp",
+          "https://cdn.modrinth.com/data/HjmxVlSr/images/da7918b77843a0a854af4988a863e45e5b403363_350.webp",
+          "https://cdn.modrinth.com/data/HjmxVlSr/images/8f3cca2d498dabf7dc01e11bcb7652a77e40e74e_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/HjmxVlSr/4e41ef8344db48b8368cd3d6f35844c8a619f446_96.webp",
+        "url": "https://modrinth.com/mod/yungs-better-mineshafts",
+        "size": 493958
+      },
+      {
+        "file": "YungsBetterNetherFortresses-26.1.2-NeoForge-4.1.1.jar",
+        "modId": "betterfortresses",
+        "name": "YUNG's Better Nether Fortresses",
+        "version": "26.1.2-NeoForge-4.1.1",
+        "category": "Приключения и данжи",
+        "desc": "Полностью перестраивает адские крепости в Незере, делая их масштабными цитаделями из трёх зон: сети мостов, центральной башни и глубоких лавовых залов. Исследование за ифритами и головами визер-скелетов становится намного интереснее и богаче на награды.",
+        "features": [
+          "Огромные адские цитадели с мостами, главной башней и подземными лавовыми залами",
+          "Новые арены со спавнерами ифритов, комнаты с наростом и тайники с лутом",
+          "Удобная навигация внутри крепости и совместимость с общими сундуками Lootr"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/Z2mXHnxP/images/40817bd0e6fcbc93590e29d808ecd2a3b3d55fe1_350.webp",
+          "https://cdn.modrinth.com/data/Z2mXHnxP/images/bd3aa1e148f7c801461575cca54875e0ec35832a_350.webp",
+          "https://cdn.modrinth.com/data/Z2mXHnxP/images/28c45635fceb2e7e29a3b5cfac030652e12a5b5f_350.webp",
+          "https://cdn.modrinth.com/data/Z2mXHnxP/images/20349ec8898000842c422f3af6cf1bbc94cdccfd_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/Z2mXHnxP/3c88dd70c00b5e47addd9fdeba53a7c96076088d_96.webp",
+        "url": "https://modrinth.com/mod/yungs-better-nether-fortresses",
+        "size": 607168
+      },
+      {
+        "file": "YungsBetterOceanMonuments-26.1.2-NeoForge-5.1.1.jar",
+        "modId": "betteroceanmonuments",
+        "name": "YUNG's Better Ocean Monuments",
+        "version": "26.1.2-NeoForge-5.1.1",
+        "category": "Приключения и данжи",
+        "desc": "Полностью перестраивает подводные крепости, превращая их в величественные многозальные океанские святилища с разнообразными комнатами, ловушками и продуманными маршрутами. Погружение к стражам и древним стражам становится полноценным подводным приключением с достойной наградой.",
+        "features": [
+          "Масштабный редизайн подводных монументов с уникальными залами и архитектурными деталями",
+          "Новые тайники, губки, трезубцы и сокровища с персональным лутом Lootr для каждого друга",
+          "Идеально дополняет рыбалку Aquaculture 2 / Starcatcher и легко ищется через Explorer's Compass"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/3dT9sgt4/images/8f7ccf9448509c1cf29ccb1ed57d1c83a7972fc7_350.webp",
+          "https://cdn.modrinth.com/data/3dT9sgt4/images/b36ab978fca1f17e91d5f38eef102014f3c6a821_350.webp",
+          "https://cdn.modrinth.com/data/3dT9sgt4/images/27999ea23da185b04447ede57466f2fabbffda82_350.webp",
+          "https://cdn.modrinth.com/data/3dT9sgt4/images/f4cd2bbe82593190c58cb124d1b4d386d6184251_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/3dT9sgt4/05c04c64ab9e5bf523701fa7bc0ac54adec25337_96.webp",
+        "url": "https://modrinth.com/mod/yungs-better-ocean-monuments",
+        "size": 1023804
+      },
+      {
+        "file": "YungsBetterStrongholds-26.1.2-NeoForge-6.1.1.jar",
+        "modId": "betterstrongholds",
+        "name": "YUNG's Better Strongholds",
+        "version": "26.1.2-NeoForge-6.1.1",
+        "category": "Приключения и данжи",
+        "desc": "Делает крепость Края масштабным и запоминающимся приключением перед финальной битвой с драконом. Вместо тесных лабиринтов вас ждут более 15 типов залов, грандиозные библиотеки, арсеналы, тайники, ловушки и величественный зал портала.",
+        "features": [
+          "Более 15 детально проработанных залов: библиотеки, арсеналы, тюрьмы и трапезные",
+          "Потайные комнаты с сокровищами и обновлённый величественный портал в Энд",
+          "Око Эндера по-прежнему безошибочно приводит прямо к новой крепости"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/kidLKymU/images/50ee9e455a7a61cdb4652e5922ffaa573e33e377_350.webp",
+          "https://cdn.modrinth.com/data/kidLKymU/images/050aa0d8f566091b387eb44817f40d59808a9a25_350.webp",
+          "https://cdn.modrinth.com/data/kidLKymU/images/8c0bd0448a8e3ebf0abb741b225e19dd46b82dad_350.webp",
+          "https://cdn.modrinth.com/data/kidLKymU/images/fd07e825b22e252f5d6f52db53461d97b4e3362e_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/kidLKymU/bfb3cac4ca4d7d891fbbcb34a1d61eaa1d6f3e9a_96.webp",
+        "url": "https://modrinth.com/mod/yungs-better-strongholds",
+        "size": 459947
+      },
+      {
+        "file": "YungsBetterWitchHuts-26.1.2-NeoForge-5.1.1.jar",
+        "modId": "betterwitchhuts",
+        "name": "YUNG's Better Witch Huts",
+        "version": "26.1.2-NeoForge-5.1.1",
+        "category": "Приключения и данжи",
+        "desc": "Обновляет болотные хижины ведьм, превращая однотипные ванильные домики в атмосферные пристанища колдуний с несколькими вариантами архитектуры и таинственными ведьминскими кругами. Внутри появились полезные награды, зельеварочные уголки и интересные детали для исследования болот.",
+        "features": [
+          "Несколько новых вариантов атмосферных хижин ведьм и загадочные ведьминские круги в болотах",
+          "Более осмысленный и ценный лут с персональным открытием сундуков через Lootr",
+          "Точно находится с помощью Explorer's Compass без путаницы со старыми хижинами"
+        ],
+        "gallery": [
+          "https://cdn.modrinth.com/data/t5FRdP87/images/ec6d607c3f8c151ce3c52a205f17bac2b940c936_350.webp",
+          "https://cdn.modrinth.com/data/t5FRdP87/images/6dfeaa2a57220ea22a7c03bc850582ef3bc649c1_350.webp",
+          "https://cdn.modrinth.com/data/t5FRdP87/images/0599db63b022dc4846edee86de9807d25bf96813_350.webp",
+          "https://cdn.modrinth.com/data/t5FRdP87/images/6bbc364a137e26687a798ef442f50ee742bee84c_350.webp"
+        ],
+        "iconUrl": "https://cdn.modrinth.com/data/t5FRdP87/20d3e930ec0a010723df61df091160104294e0b0_96.webp",
+        "url": "https://modrinth.com/mod/yungs-better-witch-huts",
+        "size": 173344
       }
     ],
     "shaders": [
@@ -1796,9 +2310,9 @@
   },
   "mandatory": true,
   "summary": "Техно-сборка вокруг Oritech",
-  "changelog": "### ✨ Основные изменения\n- Starcatcher (`v3.3.10.2-NEOFORGE-26.1.2`)\n\n### ⚙️ Конфиги, переводы и прочее\n- Обновлён ресурспак русских переводов (`Workshop_RU_Translations.zip`)\n- Обновлены конфиги (2): `iris.properties`, `профиль шейдера ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2.txt`\n- Обновлены категории, иконки и русские описания в витрине «Состав сборки»",
-  "updatedAt": "2026-12-03T23:46:26Z",
-  "releaseTag": "oritech-26.1.2-v1.0.1",
+  "changelog": "### ➕ Добавлены моды\n- **AnimatedFrames** (`v1.8`) — Добавляет крафтовые блоки экранов и команды для вывода картинок, GIF-анимаций, видео и аудио…\n- **Chat Heads** (`v1.3.3`) — Отображает аккуратную иконку головы игрока рядом с каждым его сообщением в игровом чате. В д…\n- **Dream Displays** (`v1.10.11`) — Позволяет строить в мире настоящие экраны и смотреть видео, стримы и фильмы вместе с друзьям…\n- **Explorer's Compass** (`v26.1-3.3.0-neoforge`) — Добавляет крафтовый Компас исследователя, который позволяет выбрать нужную структуру в удобн…\n- **Explorify** (`v1.6.6`) — Добавляет коллекцию из более чем 14 атмосферных структур в ванильном стиле, делая путешестви…\n- **Geophilic** (`v3.7`) — Аккуратно преображает стандартные биомы Верхнего мира в духе ванильного Minecraft, не добавл…\n- **LuckPerms** (`v5.5.85`) — Гибкая система ролей и прав доступа для совместной игры на сервере. Позволяет аккуратно расп…\n- **Nature's Compass** (`v26.1-3.3.0-neoforge`) — Добавляет крафтовый Компас природы, позволяющий найти любой биом в мире и узнать подробную и…\n- **Particle Rain** (`v4.0.4`) — Заменяет плоские ванильные полоски дождя и снега на объёмные атмосферные частицы, реагирующи…\n- **Phonon** (`v0.4.0+mc26.1.2`) — Добавляет крафтовые колонки, переносной бумбокс, серверные плейлисты и радиостанции для совм…\n- **Ping Wheel** (`v1.12.1`) — Добавляет современную систему быстрых пингов как в кооперативных играх: одним нажатием кнопк…\n- **Subtle Effects** (`v1.15.3`) — Оживляет мир сотнями тонких визуальных деталей и микро-звуков: искры от костров и факелов, п…\n- **YUNG's Better Desert Temples** (`v26.1.2-NeoForge-5.1.1`) — Полностью перестраивает пустынные пирамиды в масштабные многоуровневые гробницы с загадками…\n- **YUNG's Better Dungeons** (`v26.1.2-NeoForge-6.1.1`) — Полностью перерабатывает подземные сокровищницы Minecraft, превращая скучные комнаты со спав…\n- **YUNG's Better Jungle Temples** (`v26.1.2-NeoForge-4.1.1`) — Превращает скромный храм в джунглях в захватывающий древний лабиринт с обновлённой архитекту…\n- **YUNG's Better Mineshafts** (`v26.1.2-NeoForge-6.1.1`) — Кардинально обновляет заброшенные шахты, превращая однообразные коридоры в разветвлённую сет…\n- **YUNG's Better Nether Fortresses** (`v26.1.2-NeoForge-4.1.1`) — Полностью перестраивает адские крепости в Незере, делая их масштабными цитаделями из трёх зо…\n- **YUNG's Better Ocean Monuments** (`v26.1.2-NeoForge-5.1.1`) — Полностью перестраивает подводные крепости, превращая их в величественные многозальные океан…\n- **YUNG's Better Strongholds** (`v26.1.2-NeoForge-6.1.1`) — Делает крепость Края масштабным и запоминающимся приключением перед финальной битвой с драко…\n- **YUNG's Better Witch Huts** (`v26.1.2-NeoForge-5.1.1`) — Обновляет болотные хижины ведьм, превращая однотипные ванильные домики в атмосферные пристан…\n- *Библиотеки (+4): Cristel Lib, Fzzy Config, kotlinforforge, YUNG's API*\n\n### ⚙️ Конфиги, баланс и механики\n- Обновлены конфиги (10): `fancytabsections-client.toml`, `libtooltips-client.toml`, `selling_bin-client.toml`, `selling_bin-server.toml`, `starcatcher-client.toml` и ещё 5\n\n### 🌐 Русские переводы и витрина\n- Перевод RU: RU-перевод через агента (61 namespaces, 8412 строк + 191 файлов ассетов)\n- Обновлены категории, иконки и RU-справки в витрине «Состав сборки»",
+  "updatedAt": "2026-12-04T16:03:33Z",
+  "releaseTag": "oritech-26.1.2-v1.1.0",
   "files": [
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/advancementplaques.toml",
@@ -1934,6 +2448,13 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/3d754b2d__settings.toml"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/config/fancytabsections-client.toml",
+      "sha256": "ea131dd5dfb9b2853dec9332f6bae7c3d5550cc89989996ac19a6c016b751423",
+      "size": 23,
+      "policy": "create-only",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/ea131dd5__fancytabsections-client.toml"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/config/ferritecore-mixin.toml",
       "sha256": "f5659957a2583f18c9c45c2053e3c3c84022499555c30ed54fa4d36e7bca3ad5",
       "size": 809,
@@ -2005,10 +2526,10 @@
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/iris.properties",
-      "sha256": "b5f3beef8cff95e468811280fdc8054d2ac52a10e4060dad91c2b6dd0a76327d",
+      "sha256": "6817339d382a18dd7c2e76c7f034c87e3e3d2829f654537ea87f1aeb662fd02d",
       "size": 341,
-      "policy": "sync",
-      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.1/b5f3beef__iris.properties"
+      "policy": "create-only",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/6817339d__iris.properties"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/jade/hide-blocks.json",
@@ -2033,10 +2554,10 @@
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/jade/jade.json",
-      "sha256": "0d88f3a5c9506f3c2b197faa2e664e51987ef7e610b1f979c8a8eba68c314eef",
-      "size": 3988,
+      "sha256": "3395cffa013a7006fa879a44e793f92702683ddca1ccaaf00ffabce79c2146ce",
+      "size": 3989,
       "policy": "create-only",
-      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/0d88f3a5__jade.json"
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/3395cffa__jade.json"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/jade/profiles/1/jade.json",
@@ -2086,6 +2607,13 @@
       "size": 9069,
       "policy": "create-only",
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/44fb54f4__legendarytooltips.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/libtooltips-client.toml",
+      "sha256": "16f3c870c09819d23fdf138f630852ed523a8a92c0101ab215d78fa38f3412a0",
+      "size": 192,
+      "policy": "create-only",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/16f3c870__libtooltips-client.toml"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/lithium.properties",
@@ -2242,6 +2770,20 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/dbc181e4__resourceful-config-web.json"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/config/selling_bin-client.toml",
+      "sha256": "638b02fb58f2a76cc7f281fd8e40129ff47f758ee9bc3e735b2fcfade03e204a",
+      "size": 131,
+      "policy": "create-only",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/638b02fb__selling_bin-client.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/selling_bin-server.toml",
+      "sha256": "4066c5339cd925118e1a307727a9e37386a325fd257bdbd8f9298655571c95cd",
+      "size": 118,
+      "policy": "create-only",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/4066c533__selling_bin-server.toml"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/config/skinlayers.json",
       "sha256": "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166",
       "size": 497,
@@ -2340,6 +2882,20 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/79455c4f__springlotus.yaml"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/config/starcatcher-client.toml",
+      "sha256": "6f5ef6cc585812f8479fc9da21a48885fb9a628467f2851dfda8c28ac93ddbab",
+      "size": 1916,
+      "policy": "create-only",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/6f5ef6cc__starcatcher-client.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/starcatcher-server.toml",
+      "sha256": "bce5bbcd805b8d3d11d574f7a615b8b518d6359e4efd0c60d01f72c8696eb85a",
+      "size": 3030,
+      "policy": "create-only",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/bce5bbcd__starcatcher-server.toml"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/config/supplementaries-client.toml",
       "sha256": "e32fd3cf10ace41701f3ce4392d94a65bcd04f7ce7389bde9b7d507368380d7b",
       "size": 8926,
@@ -2352,6 +2908,13 @@
       "size": 31755,
       "policy": "sync",
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/60565794__supplementaries-common.toml"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/config/tinymultiblocklib-client.toml",
+      "sha256": "44dd5679b3a9f72255877a2203b27722ae61044024b4d05cc14245174514c9d9",
+      "size": 328,
+      "policy": "create-only",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/44dd5679__tinymultiblocklib-client.toml"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/config/titanium/titanium-tags.toml",
@@ -2529,6 +3092,13 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/58c9270f__xaerohud.txt"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/[AF]AnimatedFrames-1.8-neoforge-26.1.2.jar",
+      "sha256": "b212dd1032701ddfc3a3d0f41634e8ebf1ce5f76cdd5bc35fcbaad2a45acd38f",
+      "size": 430740,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/b212dd10__AF_AnimatedFrames-1.8-neoforge-26.1.2.jar"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/mods/AdvancedCoreInfo-neoforge-26.1.2-1.6.0.jar",
       "sha256": "1a0bf9b6eae6fd97060c13b13988e8cd3cb2b4be4a7f936993c704659e748889",
       "size": 277503,
@@ -2620,6 +3190,13 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/bab11675__carryon-neoforge-26.1.2-2.10.0.jar"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/chat_heads-1.3.3-neoforge-26.1.jar",
+      "sha256": "ced709f78a2da1b08c5aedc5f8a0b390a2e39457363e41d02cc2f55a7a1fc9df",
+      "size": 101477,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/ced709f7__chat_heads-1.3.3-neoforge-26.1.jar"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/mods/Chunky-NeoForge-1.5.66.jar",
       "sha256": "9f9303da0185fa0ae0e1d3f10a0f07b8d9e5a21e77931d4fc162dcc718a0ab4f",
       "size": 441998,
@@ -2655,11 +3232,25 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/83615733__corpse-neoforge-1.1.22_26.1.2.jar"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/cristellib-neoforge-26.1.2-3.1.13.jar",
+      "sha256": "8ed042b876b54e85d98b9493d197b94df87570b54dfc55f5f7c15cb8ea0b5edf",
+      "size": 581554,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/8ed042b8__cristellib-neoforge-26.1.2-3.1.13.jar"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/mods/curios-neoforge-15.0.0+26.1.2.jar",
       "sha256": "ea1e92cd9dbfb93d2d363e2aced406a1749a4ed3e47bf06cce463903a99fd267",
       "size": 441630,
       "policy": "sync",
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/ea1e92cd__curios-neoforge-15.0.0_26.1.2.jar"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/dreamdisplays-neoforge-26.1.2-1.10.11.jar",
+      "sha256": "1926a9a711aaea5d1d439c978b93352c2e036f7873c18221760e8900e8c69797",
+      "size": 26757979,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/1926a9a7__dreamdisplays-neoforge-26.1.2-1.10.11.jar"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/mods/dummmmmmy-26.1.2-3.0.1-neoforge.jar",
@@ -2681,6 +3272,20 @@
       "size": 5331451,
       "policy": "sync",
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/59a54308__EuphoriaPatcher-1.11.2-r5.10-neoforge.jar"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/ExplorersCompass-26.1-3.3.0-neoforge.jar",
+      "sha256": "e6169781fa2692bf670f6fd0aab3cb53f049ed097290208b1552f7fcc73fd59e",
+      "size": 171903,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/e6169781__ExplorersCompass-26.1-3.3.0-neoforge.jar"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/Explorify v1.6.6.mod.jar",
+      "sha256": "76aa6b3392b316c8bbc9f8a5005818bb882ceb8a2762a5971fb2d96414521a77",
+      "size": 775401,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/76aa6b33__Explorify_v1.6.6.mod.jar"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/mods/ferritecore-9.0.0-neoforge.jar",
@@ -2725,11 +3330,25 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/39894dea__fusion-1.3.16-neoforge-mc26.1.jar"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/fzzy_config-0.7.7+26.1+neoforge.jar",
+      "sha256": "1cae023c36e8b557b1b759366e44b423511e8918f3c9b4fe91566c688b7445d7",
+      "size": 2348328,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/1cae023c__fzzy_config-0.7.7_26.1_neoforge.jar"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/mods/geckolib-neoforge-26.1.2-5.5.3.jar",
       "sha256": "89ff84f7c76b468e609d09553d8e7e197bb2be902af204319d88ccf6b3a184c9",
       "size": 663162,
       "policy": "sync",
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/89ff84f7__geckolib-neoforge-26.1.2-5.5.3.jar"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/Geophilic v3.7.mod.jar",
+      "sha256": "9e6a98b438e078f2e4f5b79f71bfc715a730369f8cf42fd287c6e43c7441cfae",
+      "size": 1115993,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/9e6a98b4__Geophilic_v3.7.mod.jar"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/mods/Highlighter-26.1.2-neoforge-1.2.1.jar",
@@ -2774,6 +3393,13 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/1d0a2d3f__JadeAddons-26.1.2-NeoForge-26.0.2.jar"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/kotlinforforge-6.5.0-all.jar",
+      "sha256": "b2016147fcc3c7559fac86b517e30b832fb4dbb8349452ba60d0b95fedaf9150",
+      "size": 7311078,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/b2016147__kotlinforforge-6.5.0-all.jar"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/mods/kreno-neoforge-26.1.2-26.3.2-26.1.2.jar",
       "sha256": "cdc83ef51d2e19ae6ab0a9763f3f6f35da48fb33108b40b3271c9829e8484c81",
       "size": 715081,
@@ -2800,6 +3426,13 @@
       "size": 1514826,
       "policy": "sync",
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/ee1b35b0__lootr-neoforge-26.1.2-1.23.38.123.jar"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/LuckPerms-NeoForge-5.5.85.jar",
+      "sha256": "669c9227ba4d85953cfaf2297c789bc2ca7003145bd588f3ecd8783e9e108978",
+      "size": 1475769,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/669c9227__LuckPerms-NeoForge-5.5.85.jar"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/mods/mcw-bridges-3.1.2-mc26.1neoforge.jar",
@@ -2837,6 +3470,13 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/b4923774__MouseTweaks-neoforge-mc26.1-2.31.jar"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/NaturesCompass-26.1-3.3.0-neoforge.jar",
+      "sha256": "aa58cccc7c40230b75494d53fa21f008e0d76825c7881c5edbc59cf30abb79d5",
+      "size": 225441,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/aa58cccc__NaturesCompass-26.1-3.3.0-neoforge.jar"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/mods/netherportalfix-neoforge-26.1-26.1.0.1.jar",
       "sha256": "b5789acf440bdfdc8c2d118b2842a6ef2812b413d75c150a32d91d4638ac3577",
       "size": 212898,
@@ -2872,6 +3512,13 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/b851c788__oritechthings-0.1.9.jar"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/particlerain-4.0.4+26.1-neoforge.jar",
+      "sha256": "796a1bcf1c614b79ac9c026b94ffe5aeefd8a72a11d0099c6df277360bedec12",
+      "size": 625382,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/796a1bcf__particlerain-4.0.4_26.1-neoforge.jar"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/mods/patchouli-neoforge-26.1-94.jar",
       "sha256": "00f9e611930614eacd565916c906a4341363e4a43e271c1a01bda8227707dd49",
       "size": 672884,
@@ -2886,11 +3533,25 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/51a24784__PF-EMI-26.1.2-NEOFORGE_v2.0.jar"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/phonon-neoforge-26.1.2-0.4.0+mc26.1.2.jar",
+      "sha256": "43fe015b169cf39395c3cc4f461fafd8b7a375617b14fff44489486d52fe61ba",
+      "size": 455093,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/43fe015b__phonon-neoforge-26.1.2-0.4.0_mc26.1.2.jar"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/mods/PickUpNotifier-v26.1.1-mc26.1.x-NeoForge.jar",
       "sha256": "af12747d4a15a285f2356686f4a82af156dec54d1d839dd0d68d5bf64e851637",
       "size": 76869,
       "policy": "sync",
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/af12747d__PickUpNotifier-v26.1.1-mc26.1.x-NeoForge.jar"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/Ping-Wheel-1.12.1-neoforge-26.1.2.jar",
+      "sha256": "c292499589cc7590a7c5af13d9d49da1959d46026c5f28fc95beaac741e56751",
+      "size": 154952,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/c2924995__Ping-Wheel-1.12.1-neoforge-26.1.2.jar"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/mods/polymorph_plus-neoforge-1.5.1+26.1.2.jar",
@@ -3040,6 +3701,13 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.1/1b30319e__starcatcher-3.3.10.2-NEOFORGE-26.1.2.jar"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/SubtleEffects-neoforge-26.1.2-1.15.3.jar",
+      "sha256": "a44fe1d5bce63d27497b175dddb5b155246a75c40ffa4389e80d23f24c8a4a6a",
+      "size": 3532464,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/a44fe1d5__SubtleEffects-neoforge-26.1.2-1.15.3.jar"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/mods/supermartijn642configlib-1.1.8-neoforge-mc26.1.jar",
       "sha256": "1d54834496d013c9d307798f86a01906ea091ceb5981d8a0a9b7cfef63691621",
       "size": 206410,
@@ -3124,6 +3792,69 @@
       "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.0/a22783ba__xaeroworldmap-neoforge-26.1.2-1.47.2.jar"
     },
     {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/YungsApi-26.1.2-NeoForge-6.1.3.jar",
+      "sha256": "cff0f38b3192bc0b1e89ab43a5d11bc26f10e3aafc40d7c1d5e8d20d59f7d683",
+      "size": 439024,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/cff0f38b__YungsApi-26.1.2-NeoForge-6.1.3.jar"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/YungsBetterDesertTemples-26.1.2-NeoForge-5.1.1.jar",
+      "sha256": "7b010dbce306694ef746fd112329bc1650b952fb8f75ff1dcb9949f7a9e0df24",
+      "size": 902000,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/7b010dbc__YungsBetterDesertTemples-26.1.2-NeoForge-5.1.1.jar"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/YungsBetterDungeons-26.1.2-NeoForge-6.1.1.jar",
+      "sha256": "2c98d93cd758eefab15319b0d4f5ef725e99a04f0880b90dc23a85a42833153a",
+      "size": 782207,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/2c98d93c__YungsBetterDungeons-26.1.2-NeoForge-6.1.1.jar"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/YungsBetterJungleTemples-26.1.2-NeoForge-4.1.1.jar",
+      "sha256": "bfa0788c38e7096d4961aa0d1e86d3a6e7213b3333f406bbbbec37e480e3382d",
+      "size": 793878,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/bfa0788c__YungsBetterJungleTemples-26.1.2-NeoForge-4.1.1.jar"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/YungsBetterMineshafts-26.1.2-NeoForge-6.1.1.jar",
+      "sha256": "76f4e7e2ff5ae35e408db09cc0536cffa83efa9ef50fbd5983072841093a6c70",
+      "size": 493958,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/76f4e7e2__YungsBetterMineshafts-26.1.2-NeoForge-6.1.1.jar"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/YungsBetterNetherFortresses-26.1.2-NeoForge-4.1.1.jar",
+      "sha256": "2b9b5d3cd9df59e16e8738ebcab117391a697fbb2dc131b4f15e17568783ff66",
+      "size": 607168,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/2b9b5d3c__YungsBetterNetherFortresses-26.1.2-NeoForge-4.1.1.jar"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/YungsBetterOceanMonuments-26.1.2-NeoForge-5.1.1.jar",
+      "sha256": "b5dddb9cd13db393c8bef060f0f4f2cbd8f975450ff45c49b919fa51a3c13c5c",
+      "size": 1023804,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/b5dddb9c__YungsBetterOceanMonuments-26.1.2-NeoForge-5.1.1.jar"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/YungsBetterStrongholds-26.1.2-NeoForge-6.1.1.jar",
+      "sha256": "86b970528f70e5fe019779a3c0ef6ddf07f476cd308640a675b1ea8514d9f22d",
+      "size": 459947,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/86b97052__YungsBetterStrongholds-26.1.2-NeoForge-6.1.1.jar"
+    },
+    {
+      "path": "home/Oritech-26.1.2-NeoForge/mods/YungsBetterWitchHuts-26.1.2-NeoForge-5.1.1.jar",
+      "sha256": "d684d11a9d5047fc92764d29df56544e030fa50c6cd00104bfa1184c70f11459",
+      "size": 173344,
+      "policy": "sync",
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/d684d11a__YungsBetterWitchHuts-26.1.2-NeoForge-5.1.1.jar"
+    },
+    {
       "path": "home/Oritech-26.1.2-NeoForge/resourcepacks/Workshop_RU_Translations.zip",
       "sha256": "96142b2ec5ed4fe4237c659daba046f3aac6a2682003d5f5582fbf48aa008536",
       "size": 108422,
@@ -3139,10 +3870,10 @@
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/shaderpacks/ComplementaryReimagined_r5.10 + EuphoriaPatches_1.11.2.txt",
-      "sha256": "bf5d07e9a0eecc6ddd6fdfac0c056faea15d1eb6c0ccef41a0ab7a7a13788fb9",
+      "sha256": "9ea806f5f6e7deef6fb2e2051d118c531324a0911f7cd4d1163d7c462a762c97",
       "size": 156,
       "policy": "create-only",
-      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.0.1/bf5d07e9__ComplementaryReimagined_r5.10_EuphoriaPatches_1.11.2.txt"
+      "url": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.0/9ea806f5__ComplementaryReimagined_r5.10_EuphoriaPatches_1.11.2.txt"
     },
     {
       "path": "home/Oritech-26.1.2-NeoForge/shaderpacks/ComplementaryReimagined_r5.10.zip",
