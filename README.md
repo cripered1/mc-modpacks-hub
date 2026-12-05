@@ -23,16 +23,14 @@
 
 | Сборка | ID | Minecraft | Загрузчик | Версия | ОЗУ | Обновлено | Манифест |
 |---|---|---|---|---|---|---|---|
-| **Oritech 26.1.2 · Co-op** | `oritech-26.1.2` | `26.1.2` | NeoForge 26.1.2.130 | `v1.1.1` | 6 ГБ | 2026-12-04 | [`manifest.json`](packs/oritech-26.1.2/manifest.json) |
+| **Oritech 26.1.2 · Co-op** | `oritech-26.1.2` | `26.1.2` | NeoForge 26.1.2.130 | `v1.1.2` | 6 ГБ | 2026-12-05 | [`manifest.json`](packs/oritech-26.1.2/manifest.json) |
 
 ### Oritech 26.1.2 · Co-op (`oritech-26.1.2`)
 - **Описание:** Техно-сборка вокруг Oritech
-- **Последнее изменение (`v1.1.1`):** ### ⚙️ Конфиги, баланс и механики
-- Обновлены конфиги (77): `betterdeserttemples-neoforge-26_1.toml`, `betterdeserttemples/neoforge-26_1/armorstands.json`, `betterdeserttemples/neoforge-26_1/itemframes.json`, `betterdeserttemples/neoforge-26_1/README.txt`, `betterdeserttemples/README.txt` и ещё 72
-
-### 🌐 Русские переводы и витрина
-- Обновлён RU-оверлей `Workshop_RU_Translations.zip` (RU-перевод через агента (9 namespaces, 949 строк))
-- Обновлены категории, иконки и RU-справки в витрине «Состав сборки»
+- **Последнее изменение (`v1.1.2`):** ### Что исправлено в v1.1.2
+- **Русификатор и гайд Oritech (Oracle Index):** полностью восстановлены все 191 файл книги гайда Oritech и 9127 строк перевода (70 пространств имён, включая доперевод Particle Rain, Fzzy Config и Phonon).
+- **Dream Displays (YouTube и видео):** добавлен JVM-флаг `-Djava.net.useSystemProxies=true` — игра автоматически использует системный прокси Windows (NekoBox/v2rayN/Clash), если он включён, и работает напрямую без него.
+- **AnimatedFrames (бесшовные GIF/Tenor):** добавлен лёгкий клиентский мод `workshop_media_fixes-1.0.0.jar` — локальное кеширование коротких зацикленных GIF/клипов до 25 МБ и бесшовный цикл `-stream_loop -1` без пауз в конце анимации и без повторного запуска `yt-dlp`.
 
 ---
 
@@ -53,4 +51,4 @@ GitHub Releases:
 └── <pack-id>-vX.Y.Z                   # Файлы сборок с кросс-сборочной дедупликацией SHA-256
 ```
 
-<sub>Сгенерировано автоматически: MC-Пульт v3.3.0 · Обновлено: 2026-12-05T11:52:25Z</sub>
+<sub>Сгенерировано автоматически: MC-Пульт v3.3.0 · Обновлено: 2026-12-05T11:52:41Z</sub>

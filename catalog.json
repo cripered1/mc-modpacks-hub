@@ -19,7 +19,7 @@
         "shadersRecommendedMB": 10240,
         "maxRecommendedMB": 14336
       },
-      "modCount": 109,
+      "modCount": 110,
       "shaderCount": 4,
       "resourcepackCount": 1,
       "tags": [],
@@ -27,7 +27,7 @@
         {
           "icon": "🧩",
           "title": "Состав сборки",
-          "text": "AnimatedFrames, AdvancedLootInfo, Advancement Plaques, AppleSkin, Aquaculture 2, BadOptimizations, Better Advancements и ещё 102 модов + 4 шейдерпак(ов)."
+          "text": "AnimatedFrames, AdvancedLootInfo, Advancement Plaques, AppleSkin, Aquaculture 2, BadOptimizations, Better Advancements и ещё 103 модов + 4 шейдерпак(ов)."
         },
         {
           "icon": "🛡️",
@@ -45,17 +45,27 @@
         "method": "LAN / Co-op",
         "note": "Запускайте игру через «▶ Играть» — профиль и оптимальный объём ОЗУ уже настроены."
       },
-      "latestVersion": "1.1.1",
+      "latestVersion": "1.1.2",
       "mandatory": true,
       "summary": "Техно-сборка вокруг Oritech",
-      "changelog": "### ⚙️ Конфиги, баланс и механики\n- Обновлены конфиги (77): `betterdeserttemples-neoforge-26_1.toml`, `betterdeserttemples/neoforge-26_1/armorstands.json`, `betterdeserttemples/neoforge-26_1/itemframes.json`, `betterdeserttemples/neoforge-26_1/README.txt`, `betterdeserttemples/README.txt` и ещё 72\n\n### 🌐 Русские переводы и витрина\n- Обновлён RU-оверлей `Workshop_RU_Translations.zip` (RU-перевод через агента (9 namespaces, 949 строк))\n- Обновлены категории, иконки и RU-справки в витрине «Состав сборки»",
-      "updatedAt": "2026-12-04T16:30:24Z",
-      "releaseTag": "oritech-26.1.2-v1.1.1",
-      "releaseManifestUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.1/manifest-v1.1.1.json",
+      "changelog": "### Что исправлено в v1.1.2\n- **Русификатор и гайд Oritech (Oracle Index):** полностью восстановлены все 191 файл книги гайда Oritech и 9127 строк перевода (70 пространств имён, включая доперевод Particle Rain, Fzzy Config и Phonon).\n- **Dream Displays (YouTube и видео):** добавлен JVM-флаг `-Djava.net.useSystemProxies=true` — игра автоматически использует системный прокси Windows (NekoBox/v2rayN/Clash), если он включён, и работает напрямую без него.\n- **AnimatedFrames (бесшовные GIF/Tenor):** добавлен лёгкий клиентский мод `workshop_media_fixes-1.0.0.jar` — локальное кеширование коротких зацикленных GIF/клипов до 25 МБ и бесшовный цикл `-stream_loop -1` без пауз в конце анимации и без повторного запуска `yt-dlp`.",
+      "updatedAt": "2026-12-05T11:52:41Z",
+      "releaseTag": "oritech-26.1.2-v1.1.2",
+      "releaseManifestUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.2/manifest-v1.1.2.json",
       "manifestPath": "packs/oritech-26.1.2/manifest.json",
-      "fileCount": 312,
-      "totalBytes": 245854900,
+      "fileCount": 321,
+      "totalBytes": 246168484,
       "versions": [
+        {
+          "version": "1.1.2",
+          "releaseTag": "oritech-26.1.2-v1.1.2",
+          "updatedAt": "2026-12-05T11:52:41Z",
+          "changelog": "### Что исправлено в v1.1.2\n- **Русификатор и гайд Oritech (Oracle Index):** полностью восстановлены все 191 файл книги гайда Oritech и 9127 строк перевода (70 пространств имён, включая доперевод Particle Rain, Fzzy Config и Phonon).\n- **Dream Displays (YouTube и видео):** добавлен JVM-флаг `-Djava.net.useSystemProxies=true` — игра автоматически использует системный прокси Windows (NekoBox/v2rayN/Clash), если он включён, и работает напрямую без него.\n- **AnimatedFrames (бесшовные GIF/Tenor):** добавлен лёгкий клиентский мод `workshop_media_fixes-1.0.0.jar` — локальное кеширование коротких зацикленных GIF/клипов до 25 МБ и бесшовный цикл `-stream_loop -1` без пауз в конце анимации и без повторного запуска `yt-dlp`.",
+          "manifestPath": "packs/oritech-26.1.2/history/manifest-v1.1.2.json",
+          "releaseManifestUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.2/manifest-v1.1.2.json",
+          "fileCount": 321,
+          "totalBytes": 246168484
+        },
         {
           "version": "1.1.1",
           "releaseTag": "oritech-26.1.2-v1.1.1",
@@ -91,5 +101,5 @@
   ],
   "hubSha256": "a2c0da653771132a17b3b2fb7ec7ee1b5a29d9a38fd07d290918c664e81f19b0",
   "hubChangelog": "Автоматическое резервное копирование Workshop_RU_Translations.zip в .hub-backups/ перед перезаписью или удалением при синхронизации.",
-  "updatedAt": "2026-12-05T11:52:25Z"
+  "updatedAt": "2026-12-05T11:52:41Z"
 }
