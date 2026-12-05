@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "hubName": "Friends Modpack Hub",
-  "hubLatestVersion": "3.3.1",
-  "hubDownloadUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v3.3.1/FriendsModpackHub.zip",
+  "hubLatestVersion": "3.3.2",
+  "hubDownloadUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v3.3.2/FriendsModpackHub.zip",
   "packs": [
     {
       "id": "oritech-26.1.2",
@@ -89,7 +89,7 @@
       ]
     }
   ],
-  "hubSha256": "5fe40c2211e362f683847a417c56fb8e480fa162b5dda85caedee6339ee3905f",
-  "hubChangelog": "### Исправления и надёжность самообновления (v3.3.1)\n- Исправлена критическая потеря UTF-8 BOM у HubLauncher.ps1 при сборке архива (из-за чего PowerShell 5.1 падал с ParserError на кириллице после автообновления).\n- Добавлена жёсткая preflight-проверка UTF-8 BOM и синтаксиса PowerShell 5.1 при сборке ZIP и перед заменой файлов.\n- Полностью убрано лишнее окно PowerShell / Windows Terminal после самообновления: скрытый перезапуск через ProcessStartInfo (CreateNoWindow = true) + автоматическое отсоединение видимой консоли при обновлении со старых версий (3.1.0 / 3.2.x).\n- Добавлен health-check после перезапуска с автоматическим откатом на предыдущую рабочую версию при сбое запуска.\n- Friends Modpack Hub.exe теперь показывает понятное сообщение об ошибке при мгновенном сбое запуска вместо молчаливого закрытия.",
-  "updatedAt": "2026-12-04T16:30:24Z"
+  "hubSha256": "a2c0da653771132a17b3b2fb7ec7ee1b5a29d9a38fd07d290918c664e81f19b0",
+  "hubChangelog": "Автоматическое резервное копирование Workshop_RU_Translations.zip в .hub-backups/ перед перезаписью или удалением при синхронизации.",
+  "updatedAt": "2026-12-05T11:52:25Z"
 }

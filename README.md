@@ -6,17 +6,12 @@
 
 ## 🚀 Быстрый старт для друзей (установка 1 раз — дальше всё обновляется само)
 
-- **Актуальная версия клиента:** `Friends Modpack Hub v3.3.1`
-- **Скачать архив:** [`FriendsModpackHub.zip` (v3.3.1)](https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v3.3.1/FriendsModpackHub.zip)
-- **SHA-256 архива:** `5fe40c2211e362f683847a417c56fb8e480fa162b5dda85caedee6339ee3905f`
-- **Что нового в Hub v3.3.1:** ### Исправления и надёжность самообновления (v3.3.1)
-- Исправлена критическая потеря UTF-8 BOM у HubLauncher.ps1 при сборке архива (из-за чего PowerShell 5.1 падал с ParserError на кириллице после автообновления).
-- Добавлена жёсткая preflight-проверка UTF-8 BOM и синтаксиса PowerShell 5.1 при сборке ZIP и перед заменой файлов.
-- Полностью убрано лишнее окно PowerShell / Windows Terminal после самообновления: скрытый перезапуск через ProcessStartInfo (CreateNoWindow = true) + автоматическое отсоединение видимой консоли при обновлении со старых версий (3.1.0 / 3.2.x).
-- Добавлен health-check после перезапуска с автоматическим откатом на предыдущую рабочую версию при сбое запуска.
-- Friends Modpack Hub.exe теперь показывает понятное сообщение об ошибке при мгновенном сбое запуска вместо молчаливого закрытия.
+- **Актуальная версия клиента:** `Friends Modpack Hub v3.3.2`
+- **Скачать архив:** [`FriendsModpackHub.zip` (v3.3.2)](https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v3.3.2/FriendsModpackHub.zip)
+- **SHA-256 архива:** `a2c0da653771132a17b3b2fb7ec7ee1b5a29d9a38fd07d290918c664e81f19b0`
+- **Что нового в Hub v3.3.2:** Автоматическое резервное копирование Workshop_RU_Translations.zip в .hub-backups/ перед перезаписью или удалением при синхронизации.
 
-1. Скачайте [`FriendsModpackHub.zip`](https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v3.3.1/FriendsModpackHub.zip) и **полностью распакуйте папку** `FriendsModpackHub` в удобное место (например, `D:\Games\FriendsModpackHub` или на Рабочий стол — не запускайте из архиватора).
+1. Скачайте [`FriendsModpackHub.zip`](https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v3.3.2/FriendsModpackHub.zip) и **полностью распакуйте папку** `FriendsModpackHub` в удобное место (например, `D:\Games\FriendsModpackHub` или на Рабочий стол — не запускайте из архиватора).
 2. Запустите `Friends Modpack Hub.exe` (или `Запустить_ModpackHub.bat` — Python и дополнительные программы **не нужны**).
 3. Выберите нужную сборку → нажмите **«⬇ Установить / Обновить»** → нажмите **«▶ Играть»**.
 
@@ -58,4 +53,4 @@ GitHub Releases:
 └── <pack-id>-vX.Y.Z                   # Файлы сборок с кросс-сборочной дедупликацией SHA-256
 ```
 
-<sub>Сгенерировано автоматически: MC-Пульт v3.3.0 · Обновлено: 2026-12-04T16:30:24Z</sub>
+<sub>Сгенерировано автоматически: MC-Пульт v3.3.0 · Обновлено: 2026-12-05T11:52:25Z</sub>
