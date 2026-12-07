@@ -19,7 +19,7 @@
         "shadersRecommendedMB": 10240,
         "maxRecommendedMB": 14336
       },
-      "modCount": 110,
+      "modCount": 111,
       "shaderCount": 4,
       "resourcepackCount": 1,
       "tags": [],
@@ -27,7 +27,7 @@
         {
           "icon": "🧩",
           "title": "Состав сборки",
-          "text": "AnimatedFrames, AdvancedLootInfo, Advancement Plaques, AppleSkin, Aquaculture 2, BadOptimizations, Better Advancements и ещё 103 модов + 4 шейдерпак(ов)."
+          "text": "AnimatedFrames, AdvancedLootInfo, Advancement Plaques, AppleSkin, Aquaculture 2, BadOptimizations, Better Advancements и ещё 104 модов + 4 шейдерпак(ов)."
         },
         {
           "icon": "🛡️",
@@ -45,17 +45,27 @@
         "method": "LAN / Co-op",
         "note": "Запускайте игру через «▶ Играть» — профиль и оптимальный объём ОЗУ уже настроены."
       },
-      "latestVersion": "1.1.2",
+      "latestVersion": "1.1.3",
       "mandatory": true,
       "summary": "Техно-сборка вокруг Oritech",
-      "changelog": "### Что исправлено в v1.1.2\n- **Русификатор и гайд Oritech (Oracle Index):** полностью восстановлены все 191 файл книги гайда Oritech и 9127 строк перевода (70 пространств имён, включая доперевод Particle Rain, Fzzy Config и Phonon).\n- **Dream Displays (YouTube и видео):** добавлен JVM-флаг `-Djava.net.useSystemProxies=true` — игра автоматически использует системный прокси Windows (NekoBox/v2rayN/Clash), если он включён, и работает напрямую без него.\n- **AnimatedFrames (бесшовные GIF/Tenor):** добавлен лёгкий клиентский мод `workshop_media_fixes-1.0.0.jar` — локальное кеширование коротких зацикленных GIF/клипов до 25 МБ и бесшовный цикл `-stream_loop -1` без пауз в конце анимации и без повторного запуска `yt-dlp`.",
-      "updatedAt": "2026-12-05T11:52:41Z",
-      "releaseTag": "oritech-26.1.2-v1.1.2",
-      "releaseManifestUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.2/manifest-v1.1.2.json",
+      "changelog": "## 🚀 Обновление Oritech 26.1.2 · Co-op v1.1.3\n\n### 🔊 Кооп и голосовой чат\n- **Добавлен `Phonon Direct Net v1.1.0`** + базовый конфиг (`phonon_direct_net-common.toml`) — стабильное прямое сетевое соединение для голосового чата в коопе и LAN.\n\n### ⚙️ Конфиги и графика\n- Добавлен общий профиль частиц дождя (`particlerain/particles.json`).\n- Обновлены стартовые профили для новых установок (`iris.properties`, `xaero`, `ComplementaryReimagined + EuphoriaPatches`) с политикой `create-only` — личные настройки уже играющих друзей не затираются.\n- Обновлены 4-блочные RU-описания в энциклопедии «Состав сборки» (111 модов, 4 шейдера, 1 ресурспак).",
+      "updatedAt": "2026-12-07T01:27:57Z",
+      "releaseTag": "oritech-26.1.2-v1.1.3",
+      "releaseManifestUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.3/manifest-v1.1.3.json",
       "manifestPath": "packs/oritech-26.1.2/manifest.json",
-      "fileCount": 321,
-      "totalBytes": 246168484,
+      "fileCount": 325,
+      "totalBytes": 246188060,
       "versions": [
+        {
+          "version": "1.1.3",
+          "releaseTag": "oritech-26.1.2-v1.1.3",
+          "updatedAt": "2026-12-07T01:27:57Z",
+          "changelog": "## 🚀 Обновление Oritech 26.1.2 · Co-op v1.1.3\n\n### 🔊 Кооп и голосовой чат\n- **Добавлен `Phonon Direct Net v1.1.0`** + базовый конфиг (`phonon_direct_net-common.toml`) — стабильное прямое сетевое соединение для голосового чата в коопе и LAN.\n\n### ⚙️ Конфиги и графика\n- Добавлен общий профиль частиц дождя (`particlerain/particles.json`).\n- Обновлены стартовые профили для новых установок (`iris.properties`, `xaero`, `ComplementaryReimagined + EuphoriaPatches`) с политикой `create-only` — личные настройки уже играющих друзей не затираются.\n- Обновлены 4-блочные RU-описания в энциклопедии «Состав сборки» (111 модов, 4 шейдера, 1 ресурспак).",
+          "manifestPath": "packs/oritech-26.1.2/history/manifest-v1.1.3.json",
+          "releaseManifestUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.3/manifest-v1.1.3.json",
+          "fileCount": 325,
+          "totalBytes": 246188060
+        },
         {
           "version": "1.1.2",
           "releaseTag": "oritech-26.1.2-v1.1.2",
@@ -101,5 +111,5 @@
   ],
   "hubSha256": "82732b050be97e9acdebd8e7a128656a5dec2bb8f1d072e87d2e581d600a5326",
   "hubChangelog": "## ✨ Крупное обновление Friends Modpack Hub v4.0.0\n\n### 🎨 Новое оформление мира Minecraft и полный «Стиль»\n- **Темы Minecraft Ночь и День** (мягкая матовая дневная палитра без слепящего белого) с живыми 1080p панорамами и векторным SVG-миром.\n- **Мастер оформления v4** с большим живым предпросмотром окна и поочерёдным показом до окна обновлений.\n- **Полный поповер «Стиль»:** размытие фона (`0 / 4 / 8 / 14 px`), 3 режима анимаций (**Полный / Лёгкий / Статичный**), масштаб интерфейса (`90–120%`), 4-стороннее расположение каталога (**Слева / Справа / Сверху / Снизу**), 3 режима ширины (**По центру / Адаптив / Макс**) и 3 уровня прозрачности панелей (**Стекло / Баланс / Плотное**).\n- Живая ночная атмосфера (15 светлячков с ореолами, 2 слоя звёзд, метеоры, лунное сияние) без рывков при смене настроек.\n\n### 🚀 Игровые функции и 3D-клавиши\n- **1-клик автозапуск Minecraft через Legacy Launcher** (нативный AutoLogin 2 с + автосброс через 15 с) и отдельное меню опций запуска (`▾` рядом с кнопкой «Играть»).\n- **Интерактивная 3D-карта клавиш ANSI-104 и визуальная мышь M1–M6** (кнопка «Клавиши»): просмотр и переназначение вашего `options.txt`, 1-клик «Авторазвести» конфликты и автобэкап в `.hub-backups/options.txt.bak`.\n- **Богатая 4-блочная энциклопедия «Состав сборки»** (О моде, Главные фишки, Как начать, Полезно знать) + полноразмерный просмотрщик скриншотов и GIF с зумом, панорамированием и HD-оригиналами Modrinth (`raw_url`).\n- **Независимый переключатель истории версий** в блоке «Что изменилось» + кумулятивный многоверсионный Changelog в окне обновления и кнопка полноэкранного просмотра.\n\n### ⚡ Скорость, адаптивность и исправления\n- **Ускоренный запуск и кэш `ModpackCore.dll`** (~2× быстрее), вывод окна поверх браузера и чистый выход сервера при закрытии.\n- **Полная адаптивность под все окна и мониторы (720p–4K, масштаб 90–120%):** 0 обрезки краёв, полноэкранные модалки с кнопкой «На весь экран», стартовый размер окна по центру (`1140×720`) без случайного сжатия при сохранении настроек.\n- Убраны все дубли стиля и опций запуска из окна «Настройки», исправлены уведомления при оффлайне, `vnull` и защита от двойного запуска `LL.exe`.",
-  "updatedAt": "2026-12-07T01:27:35Z"
+  "updatedAt": "2026-12-07T01:27:57Z"
 }
