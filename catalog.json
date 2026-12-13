@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "hubName": "Friends Modpack Hub",
-  "hubLatestVersion": "4.1.5",
-  "hubDownloadUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v4.1.5/FriendsModpackHub.zip",
+  "hubLatestVersion": "4.1.6",
+  "hubDownloadUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v4.1.6/FriendsModpackHub.zip",
   "packs": [
     {
       "id": "oritech-26.1.2",
@@ -45,17 +45,27 @@
         "method": "LAN / Co-op",
         "note": "Запускайте игру через «▶ Играть» — профиль и оптимальный объём ОЗУ уже настроены."
       },
-      "latestVersion": "1.1.3",
+      "latestVersion": "1.1.4",
       "mandatory": true,
       "summary": "Техно-сборка вокруг Oritech",
-      "changelog": "## 🚀 Обновление Oritech 26.1.2 · Co-op v1.1.3\n\n### 🔊 Кооп и голосовой чат\n- **Добавлен `Phonon Direct Net v1.1.0`** + базовый конфиг (`phonon_direct_net-common.toml`) — стабильное прямое сетевое соединение для голосового чата в коопе и LAN.\n\n### ⚙️ Конфиги и графика\n- Добавлен общий профиль частиц дождя (`particlerain/particles.json`).\n- Обновлены стартовые профили для новых установок (`iris.properties`, `xaero`, `ComplementaryReimagined + EuphoriaPatches`) с политикой `create-only` — личные настройки уже играющих друзей не затираются.\n- Обновлены 4-блочные RU-описания в энциклопедии «Состав сборки» (111 модов, 4 шейдера, 1 ресурспак).",
-      "updatedAt": "2026-12-07T01:27:57Z",
-      "releaseTag": "oritech-26.1.2-v1.1.3",
-      "releaseManifestUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.3/manifest-v1.1.3.json",
+      "changelog": "Сохранение личных настроек звука, графики, чата и клавиш при обновлении. Локальная история и согласия остаются на устройстве. Состав модов не изменён.",
+      "updatedAt": "2026-12-13T18:20:34.526058+00:00",
+      "releaseTag": "oritech-26.1.2-v1.1.4",
+      "releaseManifestUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.4/manifest-v1.1.4.json",
       "manifestPath": "packs/oritech-26.1.2/manifest.json",
       "fileCount": 325,
-      "totalBytes": 246188060,
+      "totalBytes": 246130615,
       "versions": [
+        {
+          "version": "1.1.4",
+          "releaseTag": "oritech-26.1.2-v1.1.4",
+          "updatedAt": "2026-12-13T18:20:34.526058+00:00",
+          "changelog": "Сохранение личных настроек звука, графики, чата и клавиш при обновлении. Локальная история и согласия остаются на устройстве. Состав модов не изменён.",
+          "manifestPath": "packs/oritech-26.1.2/history/manifest-v1.1.4.json",
+          "releaseManifestUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/oritech-26.1.2-v1.1.4/manifest-v1.1.4.json",
+          "fileCount": 325,
+          "totalBytes": 246130615
+        },
         {
           "version": "1.1.3",
           "releaseTag": "oritech-26.1.2-v1.1.3",
@@ -109,7 +119,7 @@
       ]
     }
   ],
-  "hubSha256": "8466a7fba1f981fa8bad3a985bc7a0bf58a4904d5af0794f5f7120932d4807de",
-  "hubChangelog": "Обновили каталог и панель запуска. Состав сборки, клавиши, память и обслуживание доступны рядом со списком сборок. Исправили сохранение настроек запуска, сворачивание Hub и отключение уведомлений при старте. Изменение настроек больше не включает автозапуск Minecraft в Legacy Launcher.",
-  "updatedAt": "2026-12-13T18:00:56Z"
+  "hubSha256": "047cb02946b5282725181fbb589f3378685a7f43953ae7074a13131d5e1cc99c",
+  "hubChangelog": "Hub сохраняет личные настройки модов и горячие клавиши при обновлении сборки. Он проверяет скачанные файлы до установки и восстанавливает прежние файлы при сбое. Сброс настроек теперь требует подтверждения.",
+  "updatedAt": "2026-12-13T18:38:25Z"
 }
