@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "hubName": "Friends Modpack Hub",
-  "hubLatestVersion": "4.1.6",
-  "hubDownloadUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v4.1.6/FriendsModpackHub.zip",
+  "hubLatestVersion": "5.3.0",
+  "hubDownloadUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v5.3.0/FriendsModpackHub.zip",
   "packs": [
     {
       "id": "oritech-26.1.2",
@@ -119,7 +119,7 @@
       ]
     }
   ],
-  "hubSha256": "047cb02946b5282725181fbb589f3378685a7f43953ae7074a13131d5e1cc99c",
-  "hubChangelog": "Hub сохраняет личные настройки модов и горячие клавиши при обновлении сборки. Он проверяет скачанные файлы до установки и восстанавливает прежние файлы при сбое. Сброс настроек теперь требует подтверждения.",
-  "updatedAt": "2026-12-13T18:38:25Z"
+  "hubSha256": "dc49f4e91bb550dfc34dea05e2ed730b3ad8d4b905acccb31b423b45d748eb1c",
+  "hubChangelog": "Новая главная с библиотекой сборок. В разделе «Миры и инструменты» доступны резервные копии, восстановление мира в отдельную папку, безопасный запуск, графические профили, кооператив, галерея, перенос настроек и разбор вылетов. Обновления можно ставить на паузу. Автокопии включаются в разделе «Копии».",
+  "updatedAt": "2026-12-13T20:16:11Z"
 }

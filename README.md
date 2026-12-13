@@ -6,12 +6,12 @@
 
 ## 🚀 Быстрый старт для друзей (установка 1 раз — дальше всё обновляется само)
 
-- **Актуальная версия клиента:** `Friends Modpack Hub v4.1.6`
-- **Скачать архив:** [`FriendsModpackHub.zip` (v4.1.6)](https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v4.1.6/FriendsModpackHub.zip)
-- **SHA-256 архива:** `047cb02946b5282725181fbb589f3378685a7f43953ae7074a13131d5e1cc99c`
-- **Что нового в Hub v4.1.6:** Hub сохраняет личные настройки модов и горячие клавиши при обновлении сборки. Он проверяет скачанные файлы до установки и восстанавливает прежние файлы при сбое. Сброс настроек теперь требует подтверждения.
+- **Актуальная версия клиента:** `Friends Modpack Hub v5.3.0`
+- **Скачать архив:** [`FriendsModpackHub.zip` (v5.3.0)](https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v5.3.0/FriendsModpackHub.zip)
+- **SHA-256 архива:** `dc49f4e91bb550dfc34dea05e2ed730b3ad8d4b905acccb31b423b45d748eb1c`
+- **Что нового в Hub v5.3.0:** Новая главная с библиотекой сборок. В разделе «Миры и инструменты» доступны резервные копии, восстановление мира в отдельную папку, безопасный запуск, графические профили, кооператив, галерея, перенос настроек и разбор вылетов. Обновления можно ставить на паузу. Автокопии включаются в разделе «Копии».
 
-1. Скачайте [`FriendsModpackHub.zip`](https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v4.1.6/FriendsModpackHub.zip) и **полностью распакуйте папку** `FriendsModpackHub` в удобное место (например, `D:\Games\FriendsModpackHub` или на Рабочий стол — не запускайте из архиватора).
+1. Скачайте [`FriendsModpackHub.zip`](https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v5.3.0/FriendsModpackHub.zip) и **полностью распакуйте папку** `FriendsModpackHub` в удобное место (например, `D:\Games\FriendsModpackHub` или на Рабочий стол — не запускайте из архиватора).
 2. Запустите `Friends Modpack Hub.exe` (или `Запустить_ModpackHub.bat` — Python и дополнительные программы **не нужны**).
 3. Выберите нужную сборку → нажмите **«⬇ Установить / Обновить»** → нажмите **«▶ Играть»**.
 
@@ -48,4 +48,4 @@ GitHub Releases:
 └── <pack-id>-vX.Y.Z                   # Файлы сборок с кросс-сборочной дедупликацией SHA-256
 ```
 
-<sub>Сгенерировано автоматически: MC-Пульт v4.1.5 · Обновлено: 2026-12-13T18:38:25Z</sub>
+<sub>Сгенерировано автоматически: MC-Пульт v5.3.0 · Обновлено: 2026-12-13T20:16:11Z</sub>
