@@ -6,12 +6,12 @@
 
 ## 🚀 Быстрый старт для друзей (установка 1 раз — дальше всё обновляется само)
 
-- **Актуальная версия клиента:** `Friends Modpack Hub v4.1.4`
-- **Скачать архив:** [`FriendsModpackHub.zip` (v4.1.4)](https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v4.1.4/FriendsModpackHub.zip)
-- **SHA-256 архива:** `b960a80e15ac146ef43377a5a8925c77f5bd6f46ab995cfc72381cd6d9a7ec44`
-- **Что нового в Hub v4.1.4:** Обновили дневную и ночную темы, карточки сборок и оформление кнопок. Поиск, выбор версии, история обновлений, запуск, назначение клавиш и настройки памяти по-прежнему доступны. Состав Oritech 1.1.3 не изменился.
+- **Актуальная версия клиента:** `Friends Modpack Hub v4.1.5`
+- **Скачать архив:** [`FriendsModpackHub.zip` (v4.1.5)](https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v4.1.5/FriendsModpackHub.zip)
+- **SHA-256 архива:** `8466a7fba1f981fa8bad3a985bc7a0bf58a4904d5af0794f5f7120932d4807de`
+- **Что нового в Hub v4.1.5:** Обновили каталог и панель запуска. Состав сборки, клавиши, память и обслуживание доступны рядом со списком сборок. Исправили сохранение настроек запуска, сворачивание Hub и отключение уведомлений при старте. Изменение настроек больше не включает автозапуск Minecraft в Legacy Launcher.
 
-1. Скачайте [`FriendsModpackHub.zip`](https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v4.1.4/FriendsModpackHub.zip) и **полностью распакуйте папку** `FriendsModpackHub` в удобное место (например, `D:\Games\FriendsModpackHub` или на Рабочий стол — не запускайте из архиватора).
+1. Скачайте [`FriendsModpackHub.zip`](https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v4.1.5/FriendsModpackHub.zip) и **полностью распакуйте папку** `FriendsModpackHub` в удобное место (например, `D:\Games\FriendsModpackHub` или на Рабочий стол — не запускайте из архиватора).
 2. Запустите `Friends Modpack Hub.exe` (или `Запустить_ModpackHub.bat` — Python и дополнительные программы **не нужны**).
 3. Выберите нужную сборку → нажмите **«⬇ Установить / Обновить»** → нажмите **«▶ Играть»**.
 
@@ -56,4 +56,4 @@ GitHub Releases:
 └── <pack-id>-vX.Y.Z                   # Файлы сборок с кросс-сборочной дедупликацией SHA-256
 ```
 
-<sub>Сгенерировано автоматически: MC-Пульт v4.1.4 · Обновлено: 2026-12-13T16:39:16Z</sub>
+<sub>Сгенерировано автоматически: MC-Пульт v4.1.5 · Обновлено: 2026-12-13T16:39:16Z</sub>
