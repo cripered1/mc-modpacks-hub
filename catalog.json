@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "hubName": "Friends Modpack Hub",
-  "hubLatestVersion": "6.0.0",
-  "hubDownloadUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v6.0.0/FriendsModpackHub.zip",
+  "hubLatestVersion": "6.0.1",
+  "hubDownloadUrl": "https://github.com/cripered1/mc-modpacks-hub/releases/download/hub-v6.0.1/FriendsModpackHub.zip",
   "packs": [
     {
       "id": "oritech-26.1.2",
@@ -119,7 +119,7 @@
       ]
     }
   ],
-  "hubSha256": "83891a55e513b5de478a01bf80872d7f016f12a254cb500d9d187152010462ec",
-  "hubChangelog": "Главная стала компактнее. Миры, резервные копии, серверы и галерея открываются на отдельных страницах. В меню «Стиль» появилась студия с восемью пейзажами и собственными фонами. Ctrl+K открывает поиск и проверку ПК. Прерванную загрузку сборки можно продолжить, повторив установку той же версии.",
-  "updatedAt": "2026-12-13T21:17:35Z"
+  "hubSha256": "a5969a2c97daef347b0bb63c0726b651bc70e1954babc53f5c3612ea4d1bf418",
+  "hubChangelog": "На главной появились крупные цветные значки и компактная раскладка для узкого окна. При переключении вкладок команды раздела остаются на месте. Исправлены кнопка «Назад», переходы из поиска, открытие вложенных окон и обновление галереи. Убраны дубли команд и подсказки, перекрывавшие заголовки.",
+  "updatedAt": "2026-12-13T22:02:59Z"
 }
